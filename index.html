@@ -1,0 +1,2019 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>NIMA MUSIC — More Than Music. It's A Feeling.</title>
+<meta name="description" content="NIMA MUSIC — a cinematic, independent music brand. A place where every sound finds its mood." />
+<meta name="theme-color" content="#101114" />
+
+<script>
+/* apply saved language before first paint */
+(function(){
+  var l = 'en';
+  try{ l = localStorage.getItem('nima-lang') === 'fa' ? 'fa' : 'en'; }catch(e){}
+  var d = document.documentElement;
+  d.lang = l; d.dir = (l === 'fa') ? 'rtl' : 'ltr';
+})();
+</script>
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<!-- EN: Archivo Expanded (display) + Manrope (body) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/archivo/standard.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/manrope/index.css" />
+<!-- FA: Vazirmatn -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/vazirmatn/index.css" />
+
+<style>
+/* ============================================================
+   NIMA MUSIC — PREMIUM 3D BRAND SITE  (EN / FA bilingual + RTL)
+   EN type: Archivo Variable (expanded) + Manrope Variable
+   FA type: Vazirmatn Variable
+   Palette: #101114 / #1B1D22 / #F4F4F4 / #999BA2 / #C5C7CC
+   ============================================================ */
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+
+:root{
+  --bg:#101114; --bg-2:#1B1D22; --bg-3:#15171b;
+  --text:#F4F4F4; --muted:#999BA2; --accent:#C5C7CC;
+  --line:rgba(244,244,244,.085); --line-2:rgba(244,244,244,.16);
+  --metal:linear-gradient(135deg,#f2f3f5 0%,#c5c7cc 22%,#83868d 46%,#e6e8ec 62%,#9a9da4 82%,#d7d9de 100%);
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --ease-2:cubic-bezier(.16,1,.3,1);
+  --r-lg:22px; --r-md:16px; --r-sm:10px;
+  --nav-h:78px; --pad:clamp(20px,5vw,64px); --maxw:1280px;
+  --shadow-lg:0 40px 90px -30px rgba(0,0,0,.85);
+
+  /* ---------- EN typography ---------- */
+  --font-display:"Archivo Variable","Archivo",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-body:"Manrope Variable","Manrope",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+
+  --ls-3:.34em; --ls-2:.26em; --ls-1:.16em; --ls-05:.12em; --ls-0:.12em;
+  --ls-h1:-.014em; --ls-h2:-.011em; --ls-h:-.006em;
+  --lh-h:1.06; --lh-body:1.72;
+  --w-h1:780; --w-h2:730; --w-h3:680;
+  --wdth-h1:114%; --wdth-h2:112%; --wdth-h3:106%; --wdth-label:112%;
+}
+
+/* ---------- FA typography (untouched) ---------- */
+html[lang="fa"]{
+  --font-display:"Vazirmatn Variable","Vazirmatn","Segoe UI",Tahoma,ui-sans-serif,sans-serif;
+  --font-body:"Vazirmatn Variable","Vazirmatn","Segoe UI",Tahoma,ui-sans-serif,sans-serif;
+  --ls-3:.12em; --ls-2:.1em; --ls-1:.07em; --ls-05:.05em; --ls-0:.05em;
+  --ls-h1:0; --ls-h2:0; --ls-h:0;
+  --lh-h:1.32; --lh-body:1.95;
+  --w-h1:800; --w-h2:750; --w-h3:700;
+}
+
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:var(--font-body); font-size:16px; line-height:var(--lh-body);
+  font-optical-sizing:auto;
+  -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+  overflow-x:hidden; font-variant-ligatures:none;
+}
+body.is-locked{overflow:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+::selection{background:rgba(197,199,204,.28);color:#fff}
+
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:#0c0d10}
+::-webkit-scrollbar-thumb{background:#26282e;border-radius:20px;border:3px solid #0c0d10}
+::-webkit-scrollbar-thumb:hover{background:#3a3d45}
+
+h1,h2,h3,h4,.display{
+  font-family:var(--font-display);
+  letter-spacing:var(--ls-h); line-height:var(--lh-h); margin:0; font-weight:var(--w-h2);
+}
+h1{font-weight:var(--w-h1);letter-spacing:var(--ls-h1)}
+h3{font-weight:var(--w-h3)}
+h4{font-weight:600}
+
+/* expanded width axis — EN only */
+html:not([lang="fa"]) h1{font-stretch:var(--wdth-h1)}
+html:not([lang="fa"]) h2{font-stretch:var(--wdth-h2)}
+html:not([lang="fa"]) h3{font-stretch:var(--wdth-h3)}
+html:not([lang="fa"]) h4{font-stretch:104%}
+html:not([lang="fa"]) .brand-name b,
+html:not([lang="fa"]) .brand-name i,
+html:not([lang="fa"]) .sec-num,
+html:not([lang="fa"]) .loader-txt,
+html:not([lang="fa"]) .mq-track span,
+html:not([lang="fa"]) .m-menu a,
+html:not([lang="fa"]) .hero-meta dd,
+html:not([lang="fa"]) .about-list b{font-stretch:var(--wdth-label)}
+
+.container{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:var(--pad)}
+.skip{position:fixed;left:-9999px;top:12px;z-index:999;background:var(--accent);color:#0c0d10;padding:10px 18px;border-radius:999px;font-weight:700}
+.skip:focus{left:12px}
+html[dir="rtl"] .flip{transform:scaleX(-1)}
+
+/* ---------- Grain + vignette ---------- */
+.grain{
+  position:fixed;inset:-120%;z-index:120;pointer-events:none;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation:grainShift 7s steps(6) infinite;mix-blend-mode:overlay;
+}
+@keyframes grainShift{
+  0%{transform:translate3d(0,0,0)}20%{transform:translate3d(-3%,2%,0)}40%{transform:translate3d(2%,-3%,0)}
+  60%{transform:translate3d(-2%,-2%,0)}80%{transform:translate3d(3%,1%,0)}100%{transform:translate3d(0,0,0)}
+}
+.vignette{position:fixed;inset:0;z-index:110;pointer-events:none;
+  background:radial-gradient(120% 90% at 50% 40%,transparent 45%,rgba(0,0,0,.55) 100%)}
+
+/* ---------- Preloader ---------- */
+#loader{position:fixed;inset:0;z-index:400;background:#0b0c0e;display:grid;place-items:center;
+  transition:opacity .7s var(--ease),visibility .7s}
+#loader.done{opacity:0;visibility:hidden}
+.loader-in{display:flex;flex-direction:column;align-items:center;gap:22px}
+.loader-mark{width:52px;height:52px;position:relative}
+.loader-mark span{position:absolute;bottom:0;width:4px;border-radius:4px;background:var(--metal);
+  animation:eq 1.1s var(--ease) infinite alternate}
+.loader-mark span:nth-child(1){left:2px;height:16px;animation-delay:0s}
+.loader-mark span:nth-child(2){left:12px;height:34px;animation-delay:.14s}
+.loader-mark span:nth-child(3){left:22px;height:50px;animation-delay:.28s}
+.loader-mark span:nth-child(4){left:32px;height:28px;animation-delay:.42s}
+.loader-mark span:nth-child(5){left:42px;height:42px;animation-delay:.56s}
+@keyframes eq{from{transform:scaleY(.28)}to{transform:scaleY(1)}}
+.loader-txt{font-family:var(--font-display);font-weight:700;letter-spacing:var(--ls-3);font-size:13px;color:#e9eaee}
+html[dir="ltr"] .loader-txt{text-indent:var(--ls-3)}
+.loader-bar{width:190px;height:1px;background:rgba(255,255,255,.12);overflow:hidden;border-radius:2px}
+.loader-bar i{display:block;height:100%;width:0;background:var(--metal);animation:load 1.5s var(--ease) forwards}
+@keyframes load{to{width:100%}}
+
+/* ---------- Curtain ---------- */
+.curtain{position:fixed;inset:0;z-index:300;background:#0a0b0d;transform:scaleY(0);transform-origin:bottom;
+  transition:transform .42s var(--ease);pointer-events:none}
+.curtain.active{transform:scaleY(1)}
+
+/* ---------- Progress ---------- */
+.progress{position:fixed;top:0;left:0;height:2px;width:100%;z-index:150;transform-origin:0 50%;transform:scaleX(0);
+  background:linear-gradient(90deg,rgba(197,199,204,.15),#e8eaee 55%,rgba(197,199,204,.35))}
+html[dir="rtl"] .progress{transform-origin:100% 50%;
+  background:linear-gradient(270deg,rgba(197,199,204,.15),#e8eaee 55%,rgba(197,199,204,.35))}
+
+/* ---------- Nav ---------- */
+.nav{position:fixed;top:0;left:0;right:0;z-index:160;height:var(--nav-h);display:flex;align-items:center;
+  transition:height .45s var(--ease),background .45s var(--ease),border-color .45s var(--ease),backdrop-filter .45s;
+  border-bottom:1px solid transparent}
+.nav.scrolled{height:64px;background:rgba(14,15,18,.72);
+  backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);
+  border-bottom-color:var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%}
+.nav-right{display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-mark{width:34px;height:34px;flex:0 0 34px;border-radius:50%;
+  background:radial-gradient(circle at 32% 28%,#2c2f36,#0d0e11 70%);
+  border:1px solid var(--line-2);display:grid;place-items:center;position:relative;overflow:hidden}
+.brand-mark::after{content:"";position:absolute;inset:-40%;
+  background:conic-gradient(from 0deg,transparent 0 65%,rgba(255,255,255,.35) 78%,transparent 88%);animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.brand-mark svg{position:relative;z-index:2}
+.brand-name{display:flex;align-items:baseline;gap:9px;font-family:var(--font-display);line-height:1}
+.brand-name b{font-weight:750;font-size:16.5px;letter-spacing:var(--ls-0)}
+.brand-name i{font-style:normal;font-weight:500;font-size:11px;letter-spacing:var(--ls-2);color:var(--muted)}
+.nav-links{display:flex;align-items:center;gap:6px;list-style:none;margin:0;padding:0}
+.nav-links a{position:relative;display:block;padding:9px 15px;font-size:12.5px;letter-spacing:var(--ls-0);
+  color:var(--muted);font-weight:600;transition:color .35s var(--ease);border-radius:999px}
+.nav-links a::after{content:"";position:absolute;left:15px;right:15px;bottom:4px;height:1px;background:var(--accent);
+  transform:scaleX(0);transform-origin:0 50%;transition:transform .45s var(--ease-2)}
+html[dir="rtl"] .nav-links a::after{transform-origin:100% 50%}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--text)}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{transform:scaleX(1)}
+.nav-links a[aria-current="true"]{color:var(--text)}
+.nav-links a[aria-current="true"]::after{transform:scaleX(1)}
+.nav-cta{display:inline-flex;align-items:center;gap:9px;padding:11px 20px;border-radius:999px;
+  border:1px solid var(--line-2);font-size:11.5px;letter-spacing:var(--ls-05);font-weight:700;
+  background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,0));
+  transition:transform .4s var(--ease),border-color .4s,box-shadow .4s}
+.nav-cta:hover{transform:translateY(-2px);border-color:rgba(197,199,204,.55);box-shadow:0 14px 30px -14px rgba(197,199,204,.4)}
+.nav-cta svg{width:14px;height:14px}
+.burger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line-2);position:relative;flex:0 0 44px}
+.burger i{position:absolute;left:12px;width:20px;height:1.5px;background:var(--text);border-radius:2px;
+  transition:transform .4s var(--ease),opacity .3s}
+.burger i:nth-child(1){top:17px}.burger i:nth-child(2){top:22px}.burger i:nth-child(3){top:27px}
+.burger[aria-expanded="true"] i:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.burger[aria-expanded="true"] i:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] i:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+
+/* ---------- Language switch ---------- */
+.lang{position:relative;display:flex;align-items:center;gap:2px;padding:4px;border-radius:999px;
+  border:1px solid var(--line-2);background:rgba(255,255,255,.03);flex:0 0 auto}
+.lang-ind{position:absolute;top:4px;bottom:4px;left:4px;width:0;border-radius:999px;background:var(--metal);
+  box-shadow:0 6px 16px -8px rgba(197,199,204,.9),inset 0 1px 0 rgba(255,255,255,.6);
+  transition:left .45s var(--ease-2),width .45s var(--ease-2);z-index:1}
+.lang-btn{position:relative;z-index:2;padding:7px 13px;border-radius:999px;font-size:10.5px;font-weight:800;
+  letter-spacing:var(--ls-05);color:var(--muted);transition:color .4s var(--ease);line-height:1;white-space:nowrap}
+.lang-btn[aria-pressed="true"]{color:#0b0c0e}
+.lang-btn:hover{color:var(--text)}
+.lang-btn[aria-pressed="true"]:hover{color:#0b0c0e}
+.lang-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* ---------- Mobile menu ---------- */
+.m-menu{position:fixed;inset:0;z-index:155;background:rgba(11,12,14,.96);
+  backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);
+  display:flex;flex-direction:column;justify-content:center;padding:calc(var(--nav-h) + 20px) var(--pad) 40px;
+  clip-path:circle(0% at calc(100% - 46px) 40px);transition:clip-path .75s var(--ease-2);pointer-events:none}
+html[dir="rtl"] .m-menu{clip-path:circle(0% at 46px 40px)}
+.m-menu.open{clip-path:circle(150% at calc(100% - 46px) 40px);pointer-events:auto}
+html[dir="rtl"] .m-menu.open{clip-path:circle(150% at 46px 40px)}
+.m-menu ul{list-style:none;margin:0;padding:0}
+.m-menu li{overflow:hidden;border-bottom:1px solid var(--line)}
+.m-menu a{display:flex;align-items:baseline;gap:14px;padding:20px 0;
+  font-family:var(--font-display);font-weight:700;font-size:clamp(27px,8.6vw,42px);letter-spacing:var(--ls-h2);
+  transform:translateY(110%);transition:transform .7s var(--ease-2),color .3s}
+.m-menu.open a{transform:none}
+.m-menu li:nth-child(1) a{transition-delay:.10s}
+.m-menu li:nth-child(2) a{transition-delay:.17s}
+.m-menu li:nth-child(3) a{transition-delay:.24s}
+.m-menu li:nth-child(4) a{transition-delay:.31s}
+.m-menu a small{font-family:var(--font-body);font-weight:600;font-size:11px;letter-spacing:var(--ls-2);color:var(--muted)}
+.m-menu a:hover{color:var(--accent)}
+.m-foot{margin-top:34px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+
+/* ---------- Buttons ---------- */
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:11px;
+  padding:16px 30px;border-radius:999px;font-family:var(--font-body);font-size:12px;font-weight:800;
+  letter-spacing:var(--ls-1);overflow:hidden;isolation:isolate;white-space:nowrap;
+  transition:transform .45s var(--ease),box-shadow .45s var(--ease),color .35s,border-color .4s;
+  transform-style:preserve-3d}
+.btn span{position:relative;z-index:2}
+.btn svg{position:relative;z-index:2;width:15px;height:15px;flex:0 0 15px}
+.btn-primary{color:#0b0c0e;background:var(--metal);
+  box-shadow:0 18px 40px -20px rgba(197,199,204,.65),inset 0 1px 0 rgba(255,255,255,.6)}
+.btn-primary::before{content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(110deg,transparent 20%,rgba(255,255,255,.85) 45%,transparent 65%);
+  transform:translateX(-120%);transition:transform .8s var(--ease)}
+.btn-primary:hover{transform:translateY(-3px) scale(1.015);
+  box-shadow:0 26px 54px -22px rgba(197,199,204,.8),inset 0 1px 0 rgba(255,255,255,.75)}
+.btn-primary:hover::before{transform:translateX(120%)}
+.btn-ghost{color:var(--text);border:1px solid var(--line-2);background:rgba(255,255,255,.02)}
+.btn-ghost::before{content:"";position:absolute;inset:0;z-index:1;background:rgba(244,244,244,.09);opacity:0;transition:opacity .4s}
+.btn-ghost:hover{transform:translateY(-3px);border-color:rgba(197,199,204,.6)}
+.btn-ghost:hover::before{opacity:1}
+.btn-lg{padding:19px 38px;font-size:12.5px}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+
+/* ---------- Reveal + split ---------- */
+[data-reveal]{opacity:0;transform:translateY(34px);
+  transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:var(--d,0s)}
+[data-reveal].is-in{opacity:1;transform:none}
+[data-reveal="mask"]{opacity:1;transform:none}
+.w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.16em;margin-bottom:-.16em}
+.i{display:inline-block;transform:translateY(118%);transition:transform 1s var(--ease-2)}
+.is-in .i{transform:none}
+
+/* ---------- Section furniture ---------- */
+.eyebrow{display:inline-flex;align-items:center;gap:12px;margin:0 0 20px;
+  font-size:10.5px;letter-spacing:var(--ls-3);color:var(--muted);font-weight:700}
+.eyebrow::before{content:"";width:34px;height:1px;background:linear-gradient(90deg,transparent,var(--accent))}
+html[dir="rtl"] .eyebrow::before{background:linear-gradient(270deg,transparent,var(--accent))}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:28px;margin-bottom:clamp(38px,6vw,72px)}
+.sec-head h2{font-size:clamp(31px,5.8vw,68px)}
+.sec-head p{max-width:46ch;color:var(--muted);margin:0;font-size:15px}
+.sec{position:relative;padding:clamp(90px,13vw,160px) 0}
+.sec-num{font-family:var(--font-display);font-size:11px;font-weight:600;letter-spacing:var(--ls-2);color:rgba(153,155,162,.78)}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;padding-top:var(--nav-h)}
+.hero-bg{position:absolute;inset:0;z-index:0;
+  background:
+    radial-gradient(90% 70% at 78% 42%,rgba(88,96,112,.30),transparent 62%),
+    radial-gradient(70% 60% at 12% 88%,rgba(52,57,68,.32),transparent 65%),
+    linear-gradient(180deg,#0d0e11 0%,#101114 40%,#0b0c0e 100%)}
+html[dir="rtl"] .hero-bg{
+  background:
+    radial-gradient(90% 70% at 22% 42%,rgba(88,96,112,.30),transparent 62%),
+    radial-gradient(70% 60% at 88% 88%,rgba(52,57,68,.32),transparent 65%),
+    linear-gradient(180deg,#0d0e11 0%,#101114 40%,#0b0c0e 100%)}
+.hero-grid{position:absolute;inset:0;z-index:1;opacity:.32;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:78px 78px;
+  mask-image:radial-gradient(80% 70% at 55% 45%,#000 15%,transparent 78%);
+  -webkit-mask-image:radial-gradient(80% 70% at 55% 45%,#000 15%,transparent 78%)}
+.hero-spot{position:absolute;width:640px;height:640px;left:0;top:0;z-index:1;pointer-events:none;opacity:0;
+  background:radial-gradient(circle,rgba(197,199,204,.10),transparent 62%);
+  transform:translate3d(-50%,-50%,0);transition:opacity .6s}
+.hero-glow{position:absolute;right:4%;top:50%;width:min(760px,86vw);aspect-ratio:1;transform:translateY(-50%);
+  z-index:1;pointer-events:none;
+  background:radial-gradient(circle,rgba(197,199,204,.13),rgba(120,130,150,.05) 40%,transparent 68%);filter:blur(14px)}
+html[dir="rtl"] .hero-glow{right:auto;left:4%}
+#scene{position:absolute;inset:0;width:100%;height:100%;z-index:2;display:block}
+.hero-floor{position:absolute;left:50%;bottom:8%;width:min(720px,80vw);height:120px;transform:translateX(-50%);
+  z-index:2;pointer-events:none;background:radial-gradient(ellipse at center,rgba(0,0,0,.72),transparent 70%);filter:blur(20px)}
+.hero-fallback{position:absolute;inset:0;z-index:2;display:none;place-items:center}
+.hero-fallback.show{display:grid}
+.hero-fallback svg{width:min(560px,74vw);filter:drop-shadow(0 50px 70px rgba(0,0,0,.7))}
+
+.hero-inner{position:relative;z-index:5;pointer-events:none}
+.hero-inner a,.hero-inner button{pointer-events:auto}
+.hero-copy{max-width:min(860px,100%)}
+.hero-kicker{display:inline-flex;align-items:center;gap:12px;padding:8px 16px;border-radius:999px;
+  border:1px solid var(--line-2);background:rgba(255,255,255,.03);font-size:10.5px;letter-spacing:var(--ls-2);
+  color:var(--accent);font-weight:700;margin-bottom:26px;backdrop-filter:blur(6px)}
+.pulse{width:6px;height:6px;border-radius:50%;background:#e9ebef;flex:0 0 6px;
+  box-shadow:0 0 0 0 rgba(233,235,239,.6);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(233,235,239,.5)}70%{box-shadow:0 0 0 11px rgba(233,235,239,0)}100%{box-shadow:0 0 0 0 rgba(233,235,239,0)}}
+.hero h1{font-size:clamp(32px,5.8vw,76px);letter-spacing:var(--ls-h1);line-height:1.04}
+.hero h1 .l2{display:block;color:transparent;-webkit-text-stroke:1.3px rgba(244,244,244,.62);font-weight:600;margin-top:.06em}
+.hero-desc{margin:28px 0 0;max-width:46ch;color:var(--muted);font-size:clamp(15px,1.6vw,18px);line-height:1.85;font-weight:500}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:28px;margin-top:52px;padding-top:26px;border-top:1px solid var(--line)}
+.hero-meta div{min-width:110px}
+.hero-meta dt{font-size:10px;letter-spacing:var(--ls-2);color:rgba(153,155,162,.8);margin-bottom:7px;font-weight:600}
+.hero-meta dd{margin:0;font-family:var(--font-display);font-weight:650;font-size:14px;letter-spacing:var(--ls-05)}
+.hero-meta dd a{border-bottom:1px solid var(--line-2);transition:border-color .3s,color .3s}
+.hero-meta dd a:hover{color:var(--accent);border-color:var(--accent)}
+.scroll-hint{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);z-index:6;
+  display:flex;flex-direction:column;align-items:center;gap:10px;font-size:9.5px;letter-spacing:var(--ls-2);
+  color:rgba(153,155,162,.85);font-weight:600}
+.scroll-hint .bar{width:1px;height:46px;background:linear-gradient(180deg,var(--accent),transparent);position:relative;overflow:hidden}
+.scroll-hint .bar::after{content:"";position:absolute;top:-46px;left:0;width:1px;height:46px;background:#fff;animation:drop 2.4s var(--ease) infinite}
+@keyframes drop{0%{transform:translateY(0)}60%,100%{transform:translateY(96px)}}
+
+/* ---------- Marquee ---------- */
+.marquee{position:relative;overflow:hidden;padding:26px 0;border-block:1px solid var(--line);
+  background:linear-gradient(180deg,#101114,#131519)}
+.marquee::before,.marquee::after{content:"";position:absolute;top:0;bottom:0;width:16%;z-index:2;pointer-events:none}
+.marquee::before{left:0;background:linear-gradient(90deg,#101114,transparent)}
+.marquee::after{right:0;background:linear-gradient(270deg,#101114,transparent)}
+.mq-track{display:flex;width:max-content;animation:mq 34s linear infinite}
+.marquee:hover .mq-track{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+.mq-track span{display:inline-flex;align-items:center;gap:34px;padding-right:34px;
+  font-family:var(--font-display);font-weight:650;font-size:clamp(15px,2.2vw,24px);
+  letter-spacing:var(--ls-05);color:rgba(244,244,244,.26);white-space:nowrap}
+.mq-track span em{font-style:normal;color:rgba(197,199,204,.68)}
+.mq-track span::after{content:"";width:7px;height:7px;border-radius:50%;background:rgba(197,199,204,.35);flex:0 0 7px}
+
+/* ---------- ABOUT ---------- */
+.about{background:linear-gradient(180deg,#101114,#12141a 55%,#101114)}
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(40px,6vw,90px);align-items:center}
+.about-copy h2{font-size:clamp(30px,5vw,60px);margin-bottom:26px;letter-spacing:var(--ls-h2)}
+.about-copy p{color:var(--muted);font-size:clamp(15px,1.5vw,16.5px);line-height:var(--lh-body);margin:0 0 20px;max-width:58ch;font-weight:500}
+.about-copy p.lead{color:#dcdde1;font-size:clamp(16px,1.9vw,20px);line-height:1.8;font-weight:600}
+.about-list{list-style:none;margin:34px 0 0;padding:0;display:grid;gap:2px}
+.about-list li{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-top:1px solid var(--line)}
+.about-list li:last-child{border-bottom:1px solid var(--line)}
+.about-list b{font-family:var(--font-display);font-size:11px;letter-spacing:var(--ls-2);color:var(--accent);
+  min-width:88px;padding-top:5px;font-weight:650}
+.about-list span{color:var(--muted);font-size:14.5px;font-weight:500}
+
+.orb-stage{position:relative;aspect-ratio:1/1;display:grid;place-items:center;perspective:1100px}
+.orb-halo{position:absolute;inset:8%;border-radius:50%;
+  background:radial-gradient(circle at 38% 32%,rgba(197,199,204,.16),transparent 62%);filter:blur(10px)}
+.orb-rings{position:absolute;inset:0;transform-style:preserve-3d;animation:orbSpin 26s linear infinite}
+@keyframes orbSpin{to{transform:rotateX(64deg) rotateZ(360deg)}}
+.orb-rings i{position:absolute;inset:0;margin:auto;border-radius:50%;border:1px solid rgba(197,199,204,.24);
+  box-shadow:0 0 40px rgba(197,199,204,.06) inset}
+.orb-rings i:nth-child(1){width:96%;height:96%;border-color:rgba(197,199,204,.14)}
+.orb-rings i:nth-child(2){width:76%;height:76%;transform:rotateY(38deg);border-color:rgba(197,199,204,.30)}
+.orb-rings i:nth-child(3){width:58%;height:58%;transform:rotateY(-52deg) rotateX(20deg);border-color:rgba(197,199,204,.20)}
+.orb-rings i:nth-child(4){width:40%;height:40%;transform:rotateX(70deg);border-color:rgba(244,244,244,.28)}
+.orb-core{position:relative;width:38%;aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle at 32% 26%,rgba(255,255,255,.92),rgba(226,229,234,.55) 14%,rgba(120,124,132,.35) 40%,rgba(20,22,26,.92) 74%),#14161a;
+  box-shadow:0 40px 90px -20px rgba(0,0,0,.9),inset -18px -22px 50px rgba(0,0,0,.75),inset 10px 12px 34px rgba(255,255,255,.09),0 0 0 1px rgba(255,255,255,.07);
+  animation:bob 7s var(--ease) infinite alternate}
+.orb-core::after{content:"";position:absolute;inset:0;border-radius:50%;
+  background:conic-gradient(from 210deg,transparent 0 40%,rgba(255,255,255,.16) 52%,transparent 66%);mix-blend-mode:screen}
+@keyframes bob{from{transform:translateY(-9px)}to{transform:translateY(11px)}}
+.orb-chip{position:absolute;display:inline-flex;align-items:center;gap:9px;padding:9px 15px;border-radius:999px;
+  border:1px solid var(--line-2);background:rgba(16,17,20,.72);backdrop-filter:blur(10px);
+  font-size:10px;letter-spacing:var(--ls-1);color:var(--accent);font-weight:700;
+  box-shadow:0 18px 40px -22px rgba(0,0,0,.9);animation:chip 8s var(--ease) infinite alternate}
+.orb-chip .d{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px rgba(197,199,204,.8);flex:0 0 7px}
+.orb-chip:nth-of-type(1){top:12%;left:2%;animation-delay:-1s}
+.orb-chip:nth-of-type(2){bottom:20%;right:0%;animation-delay:-3.4s}
+.orb-chip:nth-of-type(3){top:52%;left:-4%;animation-delay:-5.6s}
+@keyframes chip{from{transform:translateY(-8px)}to{transform:translateY(10px)}}
+
+/* ---------- MOODS ---------- */
+.moods{background:linear-gradient(180deg,#101114,#0d0e11)}
+.mood-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,26px)}
+.mood-card{position:relative;border-radius:var(--r-lg);overflow:hidden;background:var(--bg-3);
+  border:1px solid var(--line);transform-style:preserve-3d;
+  transition:transform .6s var(--ease),border-color .5s,box-shadow .6s var(--ease);will-change:transform}
+.mood-card::after{content:"";position:absolute;inset:0;z-index:6;pointer-events:none;opacity:0;transition:opacity .5s;
+  background:radial-gradient(340px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.11),transparent 62%)}
+.mood-card:hover{border-color:rgba(197,199,204,.34);box-shadow:var(--shadow-lg)}
+.mood-card:hover::after{opacity:1}
+.mood-art{position:relative;aspect-ratio:4/3.1;overflow:hidden;background:#0b0c0e}
+.mood-art svg{width:100%;height:100%;transition:transform 1.1s var(--ease-2)}
+.mood-card:hover .mood-art svg{transform:scale(1.07)}
+.mood-art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(11,12,14,.86) 100%)}
+.mood-idx{position:absolute;top:16px;left:18px;z-index:4;font-family:var(--font-display);font-size:10.5px;font-weight:600;
+  letter-spacing:var(--ls-2);color:rgba(244,244,244,.55)}
+.mood-badge{position:absolute;top:14px;right:14px;z-index:4;padding:6px 12px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.16);background:rgba(10,11,13,.55);backdrop-filter:blur(8px);
+  font-size:9px;letter-spacing:var(--ls-1);color:var(--accent);font-weight:700}
+.mood-body{position:relative;padding:24px 24px 26px;transform:translateZ(34px)}
+.mood-body h3{font-size:clamp(19px,2.2vw,25px);letter-spacing:var(--ls-h);margin-bottom:10px}
+.mood-body p{margin:0;color:var(--muted);font-size:14px;line-height:1.8;font-weight:500}
+.mood-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.mood-tags em{font-style:normal;font-size:9.5px;letter-spacing:var(--ls-1);color:rgba(153,155,162,.95);
+  padding:5px 11px;border:1px solid var(--line);border-radius:999px;font-weight:600}
+.mood-line{position:absolute;left:0;right:0;bottom:0;height:1px;
+  background:linear-gradient(90deg,transparent,var(--accent),transparent);transform:scaleX(0);transition:transform .8s var(--ease-2)}
+.mood-card:hover .mood-line{transform:scaleX(1)}
+
+/* ---------- FEATURED ---------- */
+.featured{background:linear-gradient(180deg,#0d0e11,#12141a 60%,#101114)}
+.f-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,26px)}
+.track-card{position:relative;border-radius:var(--r-lg);overflow:hidden;background:#14161a;border:1px solid var(--line);
+  transform-style:preserve-3d;transition:transform .6s var(--ease),border-color .5s,box-shadow .6s var(--ease)}
+.track-card:hover{border-color:rgba(197,199,204,.32);box-shadow:var(--shadow-lg)}
+.track-art{position:relative;aspect-ratio:1/1;overflow:hidden;background:#0a0b0d}
+.track-art svg{width:100%;height:100%;transition:transform 1.2s var(--ease-2)}
+.track-card:hover .track-art svg{transform:scale(1.06) rotate(-1.2deg)}
+.track-art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,11,13,.1) 40%,rgba(10,11,13,.9))}
+.ph-badge{position:absolute;top:14px;left:14px;z-index:4;padding:6px 12px;border-radius:6px;
+  border:1px dashed rgba(197,199,204,.45);background:rgba(10,11,13,.6);backdrop-filter:blur(8px);
+  font-size:9px;letter-spacing:var(--ls-1);color:var(--accent);font-weight:700}
+.track-cat{position:absolute;right:14px;bottom:14px;z-index:4;font-size:9.5px;letter-spacing:var(--ls-1);
+  color:#0b0c0e;background:var(--metal);padding:6px 13px;border-radius:999px;font-weight:800}
+.track-body{padding:24px;transform:translateZ(30px)}
+.track-body h3{font-size:18.5px;margin-bottom:9px;color:#e9eaee}
+.track-body p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.8;font-weight:500}
+.track-meta{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:20px;
+  padding-top:16px;border-top:1px solid var(--line);font-size:10px;letter-spacing:var(--ls-1);
+  color:rgba(153,155,162,.9);font-weight:600}
+.editable{border-bottom:1px dashed rgba(197,199,204,.4)}
+.f-note{margin-top:34px;display:flex;gap:14px;align-items:flex-start;padding:18px 22px;border:1px dashed var(--line-2);
+  border-radius:var(--r-md);background:rgba(255,255,255,.015);color:var(--muted);font-size:13px;line-height:1.85;font-weight:500}
+.f-note svg{flex:0 0 18px;margin-top:3px;color:var(--accent)}
+
+/* ---------- CTA ---------- */
+.cta{position:relative;padding:clamp(80px,11vw,140px) 0}
+.cta-panel{position:relative;overflow:hidden;border-radius:clamp(24px,3.4vw,40px);border:1px solid var(--line-2);
+  padding:clamp(48px,7vw,100px) clamp(24px,5vw,80px);text-align:center;
+  background:radial-gradient(80% 120% at 50% -10%,rgba(197,199,204,.20),transparent 60%),linear-gradient(180deg,#181a20,#0e0f12 70%);
+  transform-style:preserve-3d;transition:transform .7s var(--ease);
+  box-shadow:0 60px 120px -50px rgba(0,0,0,.95),inset 0 1px 0 rgba(255,255,255,.07)}
+.cta-rings{position:absolute;left:50%;top:-58%;width:min(1100px,150%);aspect-ratio:1;transform:translateX(-50%);pointer-events:none;opacity:.5}
+.cta-rings i{position:absolute;inset:0;margin:auto;border-radius:50%;border:1px solid rgba(197,199,204,.14);animation:ringPulse 6s var(--ease) infinite}
+.cta-rings i:nth-child(1){width:40%;height:40%;animation-delay:0s}
+.cta-rings i:nth-child(2){width:58%;height:58%;animation-delay:.9s}
+.cta-rings i:nth-child(3){width:76%;height:76%;animation-delay:1.8s}
+.cta-rings i:nth-child(4){width:94%;height:94%;animation-delay:2.7s}
+@keyframes ringPulse{0%,100%{opacity:.18;transform:scale(1)}50%{opacity:.7;transform:scale(1.02)}}
+.cta-beam{position:absolute;left:50%;top:0;width:1px;height:100%;transform:translateX(-50%);
+  background:linear-gradient(180deg,transparent,rgba(255,255,255,.35),transparent);opacity:.5}
+.cta-in{position:relative;z-index:3;transform:translateZ(40px)}
+.cta h2{font-size:clamp(27px,5.8vw,72px);letter-spacing:var(--ls-h2);max-width:24ch;margin-inline:auto}
+.cta h2 em{font-style:normal;color:transparent;-webkit-text-stroke:1.3px rgba(197,199,204,.72)}
+.cta p{margin:26px auto 0;max-width:54ch;color:var(--muted);font-size:clamp(14.5px,1.6vw,17px);line-height:1.85;font-weight:500}
+.cta-actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:40px}
+.cta-handle{margin-top:28px;font-size:10.5px;letter-spacing:var(--ls-2);color:rgba(153,155,162,.9);direction:ltr;font-weight:600}
+
+/* ---------- CONTACT ---------- */
+.contact{background:linear-gradient(180deg,#101114,#0c0d10)}
+.c-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.2vw,26px)}
+.c-card{position:relative;padding:clamp(30px,4vw,48px);border-radius:var(--r-lg);border:1px solid var(--line);
+  background:linear-gradient(180deg,#171920,#12141a);overflow:hidden;transform-style:preserve-3d;
+  transition:transform .6s var(--ease),border-color .5s,box-shadow .6s var(--ease)}
+.c-card:hover{border-color:rgba(197,199,204,.32);box-shadow:var(--shadow-lg)}
+.c-card::before{content:"";position:absolute;top:-60%;right:-30%;width:70%;aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle,rgba(197,199,204,.16),transparent 65%);filter:blur(6px);pointer-events:none}
+html[dir="rtl"] .c-card::before{right:auto;left:-30%}
+.c-ico{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;margin-bottom:28px;
+  border:1px solid var(--line-2);background:linear-gradient(150deg,#22252c,#101216);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.09),0 20px 40px -22px rgba(0,0,0,.9);transform:translateZ(28px);
+  transition:transform .6s var(--ease),box-shadow .6s}
+.c-card:hover .c-ico{transform:translateZ(46px) rotateY(-8deg) rotateX(6deg);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 26px 50px -20px rgba(0,0,0,.95)}
+.c-ico svg{width:26px;height:26px;color:var(--accent)}
+.c-lbl{font-size:10px;letter-spacing:var(--ls-3);color:var(--muted);margin-bottom:12px;font-weight:700}
+.c-val{font-family:var(--font-display);font-weight:650;font-size:clamp(18px,2.3vw,25px);
+  letter-spacing:var(--ls-h);word-break:break-word;transform:translateZ(20px);line-height:1.5}
+.c-val a{background-image:linear-gradient(var(--accent),var(--accent));background-size:0% 1px;
+  background-repeat:no-repeat;background-position:0 100%;transition:background-size .5s var(--ease)}
+.c-val a:hover{background-size:100% 1px}
+.c-sub{margin:12px 0 28px;color:var(--muted);font-size:14px;line-height:1.85;transform:translateZ(14px);font-weight:500}
+.c-card .btn{width:100%;transform:translateZ(30px)}
+.c-card .btn:hover{transform:translateZ(38px) translateY(-3px)}
+
+/* ---------- FOOTER ---------- */
+footer{position:relative;border-top:1px solid var(--line);background:#0b0c0e;padding:clamp(56px,7vw,86px) 0 34px}
+.f-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.3fr;gap:clamp(28px,4vw,54px)}
+.f-brand p{margin:20px 0 0;color:var(--muted);font-size:13.5px;max-width:36ch;line-height:1.9;font-weight:500}
+.f-col h4{font-size:10.5px;letter-spacing:var(--ls-2);color:var(--accent);margin-bottom:20px;font-weight:800;
+  font-family:var(--font-body)}
+.f-col ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.f-col a{color:var(--muted);font-size:14px;font-weight:500;transition:color .35s,transform .35s;display:inline-block}
+.f-col a:hover{color:var(--text);transform:translateX(4px)}
+html[dir="rtl"] .f-col a:hover{transform:translateX(-4px)}
+.f-bottom{margin-top:clamp(42px,6vw,70px);padding-top:26px;border-top:1px solid var(--line);
+  display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;
+  font-size:12px;color:rgba(153,155,162,.9);font-weight:500}
+.f-eq{display:flex;align-items:flex-end;gap:3px;height:14px;margin-top:22px}
+.f-eq i{width:2px;background:rgba(197,199,204,.55);border-radius:2px;animation:eq 1.3s var(--ease) infinite alternate}
+.f-eq i:nth-child(1){height:6px;animation-delay:0s}
+.f-eq i:nth-child(2){height:12px;animation-delay:.18s}
+.f-eq i:nth-child(3){height:8px;animation-delay:.36s}
+.f-eq i:nth-child(4){height:14px;animation-delay:.54s}
+.f-eq i:nth-child(5){height:5px;animation-delay:.72s}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1180px){ .hero-copy{max-width:min(760px,100%)} }
+@media (max-width:1080px){
+  .mood-grid{grid-template-columns:repeat(2,1fr)}
+  .f-grid{grid-template-columns:repeat(2,1fr)}
+  .f-grid .track-card:last-child{grid-column:1/-1}
+  .f-grid .track-card:last-child .track-art{aspect-ratio:16/8}
+  .f-top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:1120px){ .nav-links a{padding:9px 11px} }
+@media (max-width:1020px){ .nav-cta{display:none} }
+@media (max-width:940px){
+  .nav-links{display:none}
+  .burger{display:block}
+  .about-grid{grid-template-columns:1fr}
+  .orb-stage{max-width:440px;margin-inline:auto;order:-1}
+  .c-grid{grid-template-columns:1fr}
+  .hero-copy{max-width:100%}
+}
+@media (max-width:720px){
+  :root{--nav-h:70px}
+  .hero{align-items:flex-start;padding-top:calc(var(--nav-h) + 30px);min-height:100svh}
+  .hero-inner{padding-bottom:150px}
+  .hero-glow{right:auto;left:50%;top:auto;bottom:-6%;transform:translateX(-50%);width:130vw}
+  .hero-floor{bottom:2%}
+  .scroll-hint{display:none}
+  .mood-grid,.f-grid{grid-template-columns:1fr}
+  .f-grid .track-card:last-child .track-art{aspect-ratio:1/1}
+  .f-top{grid-template-columns:1fr}
+  .hero-meta{gap:18px}
+  .btn{padding:15px 22px}
+  .lang-btn{padding:6px 10px}
+}
+@media (max-width:420px){
+  .brand-name i{display:none}
+  .nav-right{gap:8px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  [data-reveal]{opacity:1!important;transform:none!important}
+  .i{transform:none!important}
+  .grain{display:none}
+}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main" data-i18n="a11y.skip">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="curtain" id="curtain" aria-hidden="true"></div>
+
+<!-- ===================== PRELOADER ===================== -->
+<div id="loader" role="status" aria-label="NIMA MUSIC">
+  <div class="loader-in">
+    <div class="loader-mark" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="loader-txt" data-i18n="loader.txt">NIMA MUSIC</div>
+    <div class="loader-bar"><i></i></div>
+  </div>
+</div>
+
+<!-- ===================== NAV ===================== -->
+<header class="nav" id="nav">
+  <div class="container nav-in">
+    <a href="#home" class="brand" data-nav aria-label="NIMA MUSIC">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+          <path d="M3 13.5V10a9 9 0 0 1 18 0v3.5" stroke="#C5C7CC" stroke-width="1.7" stroke-linecap="round"/>
+          <rect x="1.6" y="12.6" width="5" height="7.6" rx="2.4" fill="#C5C7CC"/>
+          <rect x="17.4" y="12.6" width="5" height="7.6" rx="2.4" fill="#C5C7CC"/>
+        </svg>
+      </span>
+      <span class="brand-name"><b data-i18n="brand.a">NIMA</b><i data-i18n="brand.b">MUSIC</i></span>
+    </a>
+
+    <nav aria-label="Primary">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" data-nav aria-current="true" data-i18n="nav.home">Home</a></li>
+        <li><a href="#about" data-nav data-i18n="nav.about">About</a></li>
+        <li><a href="#music" data-nav data-i18n="nav.music">Our Music</a></li>
+        <li><a href="#contact" data-nav data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-right">
+      <div class="lang" role="group" aria-label="Language / زبان">
+        <span class="lang-ind" aria-hidden="true"></span>
+        <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-set-lang="fa" aria-pressed="false">FA</button>
+      </div>
+
+      <a class="nav-cta" href="https://t.me/nimamp3x" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.5 3.5 2.8 10.9c-.9.4-.9 1.6.1 1.9l4.6 1.5 1.8 5.4c.3.8 1.3 1 1.9.4l2.6-2.6 4.6 3.4c.7.5 1.7.1 1.9-.7l3-15c.2-.9-.7-1.6-1.5-1.3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        <span data-i18n="nav.telegram">Telegram</span>
+      </a>
+
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="mMenu" data-i18n-aria="nav.openMenu" aria-label="Open menu">
+        <i></i><i></i><i></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== MOBILE MENU ===================== -->
+<div class="m-menu" id="mMenu" aria-hidden="true">
+  <nav aria-label="Mobile">
+    <ul>
+      <li><a href="#home" data-nav><small>۰۱</small><span data-i18n="nav.home">Home</span></a></li>
+      <li><a href="#about" data-nav><small>۰۲</small><span data-i18n="nav.about">About</span></a></li>
+      <li><a href="#music" data-nav><small>۰۳</small><span data-i18n="nav.music">Our Music</span></a></li>
+      <li><a href="#contact" data-nav><small>۰۴</small><span data-i18n="nav.contact">Contact</span></a></li>
+    </ul>
+  </nav>
+  <div class="m-foot">
+    <div class="lang" role="group" aria-label="Language / زبان">
+      <span class="lang-ind" aria-hidden="true"></span>
+      <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
+      <button type="button" class="lang-btn" data-set-lang="fa" aria-pressed="false">FA</button>
+    </div>
+    <a class="btn btn-primary" href="https://t.me/nimamp3x" target="_blank" rel="noopener noreferrer"><span data-i18n="hero.btn2">Join Our Telegram</span></a>
+    <a class="btn btn-ghost" href="mailto:nima.shirmo@gmail.com"><span data-i18n="contact.emailBtn">Email Us</span></a>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="home">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="hero-spot" id="heroSpot" aria-hidden="true"></div>
+  <div class="hero-glow" aria-hidden="true"></div>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="hero-floor" aria-hidden="true"></div>
+
+  <div class="hero-fallback" id="heroFallback" aria-hidden="true">
+    <svg viewBox="0 0 600 480" role="img" aria-label="NIMA MUSIC headphones">
+      <defs>
+        <linearGradient id="fbMetal" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#f2f3f5"/><stop offset=".35" stop-color="#9a9da4"/>
+          <stop offset=".6" stop-color="#e6e8ec"/><stop offset="1" stop-color="#7d8087"/>
+        </linearGradient>
+        <linearGradient id="fbDark" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#2a2d34"/><stop offset="1" stop-color="#0e1013"/>
+        </linearGradient>
+        <radialGradient id="fbPad" cx=".38" cy=".3" r=".8">
+          <stop offset="0" stop-color="#33373f"/><stop offset="1" stop-color="#0a0b0d"/>
+        </radialGradient>
+      </defs>
+      <path d="M150 300V210c0-83 67-150 150-150s150 67 150 150v90" fill="none" stroke="url(#fbDark)" stroke-width="30" stroke-linecap="round"/>
+      <path d="M150 300V210c0-83 67-150 150-150s150 67 150 150v90" fill="none" stroke="url(#fbMetal)" stroke-width="7" stroke-linecap="round" opacity=".85"/>
+      <path d="M196 128c26-24 62-38 104-38s78 14 104 38" fill="none" stroke="#1a1d22" stroke-width="20" stroke-linecap="round"/>
+      <g>
+        <rect x="118" y="268" width="16" height="70" rx="8" fill="url(#fbMetal)"/>
+        <ellipse cx="150" cy="352" rx="60" ry="76" fill="url(#fbDark)"/>
+        <ellipse cx="150" cy="352" rx="60" ry="76" fill="none" stroke="url(#fbMetal)" stroke-width="3" opacity=".9"/>
+        <ellipse cx="150" cy="352" rx="40" ry="55" fill="url(#fbPad)"/>
+        <circle cx="150" cy="352" r="14" fill="none" stroke="url(#fbMetal)" stroke-width="2" opacity=".7"/>
+      </g>
+      <g>
+        <rect x="466" y="268" width="16" height="70" rx="8" fill="url(#fbMetal)"/>
+        <ellipse cx="450" cy="352" rx="60" ry="76" fill="url(#fbDark)"/>
+        <ellipse cx="450" cy="352" rx="60" ry="76" fill="none" stroke="url(#fbMetal)" stroke-width="3" opacity=".9"/>
+        <ellipse cx="450" cy="352" rx="40" ry="55" fill="url(#fbPad)"/>
+        <circle cx="450" cy="352" r="14" fill="none" stroke="url(#fbMetal)" stroke-width="2" opacity=".7"/>
+      </g>
+    </svg>
+  </div>
+
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <p class="hero-kicker" data-reveal style="--d:.15s"><span class="pulse"></span> <span data-i18n="hero.kicker">NIMA MUSIC — SOUND BRAND</span></p>
+
+      <h1 data-reveal="mask" data-split data-i18n-html="hero.h1">
+        MORE THAN MUSIC.
+        <span class="l2">IT'S A FEELING.</span>
+      </h1>
+
+      <p class="hero-desc" data-reveal style="--d:.55s" data-i18n="hero.desc">A place where every sound finds its mood.</p>
+
+      <div class="hero-cta" data-reveal style="--d:.68s">
+        <a class="btn btn-primary btn-lg" href="#music" data-nav>
+          <span data-i18n="hero.btn1">Explore Nima Music</span>
+          <svg class="flip" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn btn-ghost btn-lg" href="https://t.me/nimamp3x" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.5 3.5 2.8 10.9c-.9.4-.9 1.6.1 1.9l4.6 1.5 1.8 5.4c.3.8 1.3 1 1.9.4l2.6-2.6 4.6 3.4c.7.5 1.7.1 1.9-.7l3-15c.2-.9-.7-1.6-1.5-1.3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <span data-i18n="hero.btn2">Join Our Telegram</span>
+        </a>
+      </div>
+
+      <dl class="hero-meta" data-reveal style="--d:.8s">
+        <div><dt data-i18n="hero.m1l">Identity</dt><dd data-i18n="hero.m1v">Cinematic · Minimal</dd></div>
+        <div><dt data-i18n="hero.m2l">Sonic Moods</dt><dd data-i18n="hero.m2v">Six Worlds</dd></div>
+        <div><dt data-i18n="hero.m3l">Official Channel</dt><dd><a href="https://t.me/nimamp3x" target="_blank" rel="noopener noreferrer" data-i18n="hero.m3v">@nimamp3x</a></dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <div class="scroll-hint" aria-hidden="true"><span data-i18n="hero.scroll">Scroll</span><span class="bar"></span></div>
+</section>
+
+<!-- ===================== MARQUEE ===================== -->
+<div class="marquee" aria-hidden="true">
+  <div class="mq-track" id="mqTrack">
+    <span data-i18n-html="mq1">More than music <em>it's a feeling</em></span>
+    <span data-i18n="mq2">Nima Music</span>
+    <span data-i18n="mq3">Every sound finds its mood</span>
+    <span data-i18n-html="mq4">Rap · Emotional · Calm</span>
+    <span data-i18n-html="mq5">Motivational · Cinematic · Electronic</span>
+    <span data-i18n-html="mq1">More than music <em>it's a feeling</em></span>
+    <span data-i18n="mq2">Nima Music</span>
+    <span data-i18n="mq3">Every sound finds its mood</span>
+    <span data-i18n-html="mq4">Rap · Emotional · Calm</span>
+    <span data-i18n-html="mq5">Motivational · Cinematic · Electronic</span>
+  </div>
+</div>
+
+<!-- ===================== ABOUT ===================== -->
+<section class="sec about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-copy">
+        <p class="eyebrow" data-reveal><span class="sec-num" data-i18n="n01">01</span> <span data-i18n="about.eb">— The Brand</span></p>
+        <h2 data-reveal="mask" data-split data-i18n-html="about.h2">Sound, shaped into mood.</h2>
+
+        <p class="lead" data-reveal style="--d:.12s" data-i18n="about.lead">
+          From emotional melodies to energetic rhythms, Nima Music brings different musical worlds together in one place.
+        </p>
+        <p data-reveal style="--d:.2s" data-i18n="about.p2">
+          NIMA MUSIC is an independent music brand built around atmosphere and identity. Every release, every visual and every mood is treated as one continuous piece of art — dark, cinematic, minimal and emotionally direct.
+        </p>
+        <p data-reveal style="--d:.26s" data-i18n="about.p3">No noise. No clutter. Only sound that carries a feeling.</p>
+
+        <ul class="about-list" data-reveal style="--d:.32s">
+          <li><b data-i18n="about.l1t">Vision</b><span data-i18n="about.l1d">A single destination where different genres and moods live side by side.</span></li>
+          <li><b data-i18n="about.l2t">Style</b><span data-i18n="about.l2d">Cinematic, minimal and premium — a recognisable dark sonic identity.</span></li>
+          <li><b data-i18n="about.l3t">Focus</b><span data-i18n="about.l3d">Atmosphere first. Every sound is chosen for the feeling it creates.</span></li>
+        </ul>
+      </div>
+
+      <div class="orb-stage" data-reveal style="--d:.18s" aria-hidden="true">
+        <div class="orb-halo"></div>
+        <div class="orb-rings"><i></i><i></i><i></i><i></i></div>
+        <div class="orb-core"></div>
+        <span class="orb-chip"><span class="d"></span><span data-i18n="about.chip1">Cinematic</span></span>
+        <span class="orb-chip"><span class="d"></span><span data-i18n="about.chip2">Minimal</span></span>
+        <span class="orb-chip"><span class="d"></span><span data-i18n="about.chip3">Premium</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== MOODS ===================== -->
+<section class="sec moods" id="music">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow" data-reveal><span class="sec-num" data-i18n="n02">02</span> <span data-i18n="music.eb">— Music Identity</span></p>
+        <h2 data-reveal="mask" data-split data-i18n-html="music.h2">Six moods. One identity.</h2>
+      </div>
+      <p data-reveal style="--d:.2s" data-i18n="music.head">
+        The sonic worlds represented by NIMA MUSIC — each with its own atmosphere, texture and visual language.
+      </p>
+    </div>
+
+    <div class="mood-grid">
+
+      <article class="mood-card tilt" data-reveal style="--d:0s">
+        <div class="mood-art">
+          <span class="mood-idx" data-i18n="m01">01</span><span class="mood-badge" data-i18n="music.badge">Mood</span>
+          <svg viewBox="0 0 400 310" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Rap">
+            <defs>
+              <linearGradient id="rpA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#26292f"/><stop offset="1" stop-color="#0b0c0e"/></linearGradient>
+              <linearGradient id="rpB" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#C5C7CC" stop-opacity="0"/><stop offset=".5" stop-color="#e9ebef" stop-opacity=".9"/><stop offset="1" stop-color="#C5C7CC" stop-opacity=".05"/></linearGradient>
+              <linearGradient id="rpC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C5C7CC" stop-opacity=".55"/><stop offset="1" stop-color="#C5C7CC" stop-opacity="0"/></linearGradient>
+            </defs>
+            <rect width="400" height="310" fill="url(#rpA)"/>
+            <polygon points="0,310 78,86 138,310" fill="#171a1f"/>
+            <polygon points="78,86 168,310 138,310" fill="#23272e"/>
+            <polygon points="232,310 300,120 356,310" fill="#14171b"/>
+            <polygon points="300,120 400,310 356,310" fill="#1e2228"/>
+            <polygon points="150,310 214,168 268,310" fill="#0f1114"/>
+            <rect x="192" y="52" width="16" height="120" rx="8" fill="url(#rpC)"/>
+            <circle cx="200" cy="52" r="26" fill="none" stroke="url(#rpB)" stroke-width="2"/>
+            <circle cx="200" cy="52" r="12" fill="none" stroke="#C5C7CC" stroke-opacity=".45" stroke-width="1.4"/>
+            <g stroke="#C5C7CC" stroke-opacity=".22" stroke-width="1">
+              <line x1="0" y1="252" x2="400" y2="252"/><line x1="0" y1="272" x2="400" y2="272"/><line x1="0" y1="292" x2="400" y2="292"/>
+            </g>
+            <g fill="#e9ebef" fill-opacity=".75">
+              <rect x="46" y="238" width="3" height="26"/><rect x="56" y="228" width="3" height="36"/>
+              <rect x="66" y="244" width="3" height="20"/><rect x="330" y="232" width="3" height="32"/>
+              <rect x="340" y="242" width="3" height="22"/><rect x="350" y="224" width="3" height="40"/>
+            </g>
+          </svg>
+        </div>
+        <div class="mood-body">
+          <h3 data-i18n="mood1.t">Rap</h3>
+          <p data-i18n="mood1.d">Heavy low-end, sharp delivery and raw urban texture. Attitude in every bar.</p>
+          <div class="mood-tags" data-i18n-html="mood1.tags"><em>Boom Bap</em><em>Trap</em><em>Drill</em></div>
+        </div>
+        <span class="mood-line"></span>
+      </article>
+
+      <article class="mood-card tilt" data-reveal style="--d:.08s">
+        <div class="mood-art">
+          <span class="mood-idx" data-i18n="m02">02</span><span class="mood-badge" data-i18n="music.badge">Mood</span>
+          <svg viewBox="0 0 400 310" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Emotional">
+            <defs>
+              <radialGradient id="emA" cx=".5" cy=".42" r=".72"><stop offset="0" stop-color="#2b3038"/><stop offset="1" stop-color="#0b0c0e"/></radialGradient>
+              <linearGradient id="emB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".85"/><stop offset="1" stop-color="#8d9098" stop-opacity=".15"/></linearGradient>
+            </defs>
+            <rect width="400" height="310" fill="url(#emA)"/>
+            <g fill="none" stroke="url(#emB)">
+              <circle cx="200" cy="150" r="112" stroke-opacity=".14" stroke-width="1"/>
+              <circle cx="200" cy="150" r="92" stroke-opacity=".22" stroke-width="1" stroke-dasharray="4 9"/>
+              <circle cx="200" cy="150" r="70" stroke-opacity=".4" stroke-width="1.2"/>
+              <circle cx="200" cy="150" r="48" stroke-opacity=".28" stroke-width="1" stroke-dasharray="2 7"/>
+            </g>
+            <path d="M200 200c-26-18-44-32-44-52a24 24 0 0 1 44-14 24 24 0 0 1 44 14c0 20-18 34-44 52Z" fill="none" stroke="url(#emB)" stroke-width="1.8" stroke-opacity=".9"/>
+            <path d="M200 214v46" stroke="#C5C7CC" stroke-opacity=".35" stroke-width="1"/>
+            <circle cx="200" cy="264" r="3" fill="#e9ebef" fill-opacity=".7"/>
+            <g stroke="#C5C7CC" stroke-opacity=".16" stroke-width="1">
+              <path d="M0 292 Q100 274 200 292 T400 292"/><path d="M0 302 Q100 288 200 302 T400 302"/>
+            </g>
+          </svg>
+        </div>
+        <div class="mood-body">
+          <h3 data-i18n="mood2.t">Emotional</h3>
+          <p data-i18n="mood2.d">Slow melodies and intimate vocals made for late nights and honest moments.</p>
+          <div class="mood-tags" data-i18n-html="mood2.tags"><em>Melodic</em><em>Lo-Fi</em><em>Soul</em></div>
+        </div>
+        <span class="mood-line"></span>
+      </article>
+
+      <article class="mood-card tilt" data-reveal style="--d:.16s">
+        <div class="mood-art">
+          <span class="mood-idx" data-i18n="m03">03</span><span class="mood-badge" data-i18n="music.badge">Mood</span>
+          <svg viewBox="0 0 400 310" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Calm">
+            <defs>
+              <linearGradient id="caA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e222a"/><stop offset="1" stop-color="#0a0b0d"/></linearGradient>
+              <radialGradient id="caB" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#f2f3f5"/><stop offset=".45" stop-color="#9ea1a8"/><stop offset="1" stop-color="#1b1e23"/></radialGradient>
+              <radialGradient id="caC" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#4a4f58"/><stop offset="1" stop-color="#101216"/></radialGradient>
+            </defs>
+            <rect width="400" height="310" fill="url(#caA)"/>
+            <circle cx="146" cy="112" r="46" fill="url(#caB)" opacity=".95"/>
+            <circle cx="256" cy="146" r="26" fill="url(#caC)"/>
+            <rect y="196" width="400" height="114" fill="#08090b" opacity=".55"/>
+            <g stroke="#C5C7CC" stroke-opacity=".3">
+              <line x1="0" y1="196" x2="400" y2="196" stroke-opacity=".55"/>
+              <line x1="30" y1="214" x2="370" y2="214" stroke-opacity=".22"/>
+              <line x1="60" y1="232" x2="340" y2="232" stroke-opacity=".16"/>
+              <line x1="90" y1="250" x2="310" y2="250" stroke-opacity=".12"/>
+              <line x1="120" y1="268" x2="280" y2="268" stroke-opacity=".08"/>
+            </g>
+            <ellipse cx="146" cy="198" rx="46" ry="8" fill="#C5C7CC" opacity=".1"/>
+            <g fill="#e9ebef" fill-opacity=".5">
+              <circle cx="60" cy="52" r="1.6"/><circle cx="330" cy="70" r="1.4"/><circle cx="290" cy="40" r="1.8"/><circle cx="96" cy="86" r="1.2"/><circle cx="352" cy="120" r="1.3"/>
+            </g>
+          </svg>
+        </div>
+        <div class="mood-body">
+          <h3 data-i18n="mood3.t">Calm</h3>
+          <p data-i18n="mood3.d">Ambient layers and breathing space. Quiet sound designed to slow everything down.</p>
+          <div class="mood-tags" data-i18n-html="mood3.tags"><em>Ambient</em><em>Chill</em><em>Downtempo</em></div>
+        </div>
+        <span class="mood-line"></span>
+      </article>
+
+      <article class="mood-card tilt" data-reveal style="--d:0s">
+        <div class="mood-art">
+          <span class="mood-idx" data-i18n="m04">04</span><span class="mood-badge" data-i18n="music.badge">Mood</span>
+          <svg viewBox="0 0 400 310" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Motivational">
+            <defs>
+              <linearGradient id="moA" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0c0d10"/><stop offset="1" stop-color="#2a2e35"/></linearGradient>
+              <linearGradient id="moB" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#C5C7CC" stop-opacity=".05"/><stop offset="1" stop-color="#ffffff" stop-opacity=".95"/></linearGradient>
+            </defs>
+            <rect width="400" height="310" fill="url(#moA)"/>
+            <g fill="url(#moB)">
+              <polygon points="42,310 62,196 82,310"/>
+              <polygon points="94,310 118,150 142,310"/>
+              <polygon points="154,310 184,96 214,310"/>
+              <polygon points="226,310 252,140 278,310"/>
+              <polygon points="290,310 312,190 334,310"/>
+              <polygon points="344,310 360,232 376,310" opacity=".6"/>
+            </g>
+            <path d="M20 250 L110 178 L180 210 L280 96 L380 132" fill="none" stroke="#e9ebef" stroke-opacity=".55" stroke-width="1.6" stroke-linejoin="round"/>
+            <circle cx="280" cy="96" r="5" fill="#fff" fill-opacity=".9"/>
+            <circle cx="280" cy="96" r="14" fill="none" stroke="#C5C7CC" stroke-opacity=".35"/>
+            <line x1="0" y1="310" x2="400" y2="310" stroke="#C5C7CC" stroke-opacity=".3"/>
+          </svg>
+        </div>
+        <div class="mood-body">
+          <h3 data-i18n="mood4.t">Motivational</h3>
+          <p data-i18n="mood4.d">Driving percussion and rising energy — sound that pushes forward movement.</p>
+          <div class="mood-tags" data-i18n-html="mood4.tags"><em>Epic</em><em>Hybrid</em><em>Drive</em></div>
+        </div>
+        <span class="mood-line"></span>
+      </article>
+
+      <article class="mood-card tilt" data-reveal style="--d:.08s">
+        <div class="mood-art">
+          <span class="mood-idx" data-i18n="m05">05</span><span class="mood-badge" data-i18n="music.badge">Mood</span>
+          <svg viewBox="0 0 400 310" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Cinematic">
+            <defs>
+              <linearGradient id="ciA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22262e"/><stop offset=".55" stop-color="#12141a"/><stop offset="1" stop-color="#08090b"/></linearGradient>
+              <radialGradient id="ciB" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset=".55" stop-color="#C5C7CC" stop-opacity=".22"/><stop offset="1" stop-color="#C5C7CC" stop-opacity="0"/></radialGradient>
+            </defs>
+            <rect width="400" height="310" fill="url(#ciA)"/>
+            <circle cx="200" cy="150" r="98" fill="url(#ciB)" opacity=".5"/>
+            <circle cx="200" cy="150" r="52" fill="none" stroke="#e9ebef" stroke-opacity=".38"/>
+            <polygon points="0,238 74,168 138,214 210,150 286,208 348,176 400,224 400,310 0,310" fill="#0d0f13"/>
+            <polygon points="0,262 66,214 132,248 206,196 274,242 340,214 400,252 400,310 0,310" fill="#08090b"/>
+            <line x1="0" y1="238" x2="400" y2="238" stroke="#C5C7CC" stroke-opacity=".22"/>
+            <g stroke="#e9ebef" stroke-opacity=".18">
+              <line x1="200" y1="0" x2="200" y2="60"/><line x1="200" y1="240" x2="200" y2="310"/>
+            </g>
+            <rect x="24" y="24" width="26" height="1" fill="#C5C7CC" opacity=".5"/>
+            <rect x="350" y="286" width="26" height="1" fill="#C5C7CC" opacity=".5"/>
+          </svg>
+        </div>
+        <div class="mood-body">
+          <h3 data-i18n="mood5.t">Cinematic</h3>
+          <p data-i18n="mood5.d">Wide orchestral depth and tension built for visuals, trailers and imagination.</p>
+          <div class="mood-tags" data-i18n-html="mood5.tags"><em>Score</em><em>Trailer</em><em>Atmospheric</em></div>
+        </div>
+        <span class="mood-line"></span>
+      </article>
+
+      <article class="mood-card tilt" data-reveal style="--d:.16s">
+        <div class="mood-art">
+          <span class="mood-idx" data-i18n="m06">06</span><span class="mood-badge" data-i18n="music.badge">Mood</span>
+          <svg viewBox="0 0 400 310" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Electronic">
+            <defs>
+              <radialGradient id="elA" cx=".5" cy=".5" r=".7"><stop offset="0" stop-color="#252a32"/><stop offset="1" stop-color="#0a0b0d"/></radialGradient>
+              <linearGradient id="elB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset="1" stop-color="#8b8e95" stop-opacity=".2"/></linearGradient>
+            </defs>
+            <rect width="400" height="310" fill="url(#elA)"/>
+            <g fill="none" stroke="url(#elB)">
+              <ellipse cx="200" cy="155" rx="146" ry="52" stroke-opacity=".2"/>
+              <ellipse cx="200" cy="155" rx="112" ry="40" stroke-opacity=".38"/>
+              <ellipse cx="200" cy="155" rx="78" ry="28" stroke-opacity=".6"/>
+              <ellipse cx="200" cy="155" rx="44" ry="16" stroke-opacity=".85"/>
+            </g>
+            <circle cx="200" cy="155" r="9" fill="#f4f4f4" fill-opacity=".9"/>
+            <g stroke="#C5C7CC" stroke-opacity=".14">
+              <line x1="0" y1="60" x2="400" y2="60"/><line x1="0" y1="250" x2="400" y2="250"/>
+            </g>
+            <polyline points="20,155 60,155 74,118 88,192 102,138 118,155 282,155 298,126 312,184 326,142 340,155 380,155"
+                      fill="none" stroke="#e9ebef" stroke-opacity=".7" stroke-width="1.6" stroke-linejoin="round"/>
+            <g fill="#e9ebef" fill-opacity=".55">
+              <rect x="150" y="66" width="2" height="10"/><rect x="200" y="62" width="2" height="14"/><rect x="250" y="66" width="2" height="10"/>
+            </g>
+          </svg>
+        </div>
+        <div class="mood-body">
+          <h3 data-i18n="mood6.t">Electronic</h3>
+          <p data-i18n="mood6.d">Synthetic textures, deep bass and precise rhythm — modern sound in motion.</p>
+          <div class="mood-tags" data-i18n-html="mood6.tags"><em>House</em><em>Synth</em><em>Bass</em></div>
+        </div>
+        <span class="mood-line"></span>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FEATURED ===================== -->
+<section class="sec featured" id="featured">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow" data-reveal><span class="sec-num" data-i18n="n03">03</span> <span data-i18n="feat.eb">— Selection</span></p>
+        <h2 data-reveal="mask" data-split data-i18n-html="feat.h2">Featured Sounds</h2>
+      </div>
+      <p data-reveal style="--d:.2s" data-i18n="feat.head">A visual showcase of featured selections from the NIMA MUSIC catalogue.</p>
+    </div>
+
+    <div class="f-grid">
+
+      <article class="track-card tilt" data-reveal style="--d:0s">
+        <div class="track-art">
+          <span class="ph-badge" data-i18n="feat.badge">Editable Placeholder</span>
+          <span class="track-cat" data-i18n="feat.cat1">Cinematic</span>
+          <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Featured artwork">
+            <defs>
+              <radialGradient id="ftA" cx=".5" cy=".38" r=".72"><stop offset="0" stop-color="#2a2e36"/><stop offset="1" stop-color="#090a0c"/></radialGradient>
+              <linearGradient id="ftB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f5f7"/><stop offset=".4" stop-color="#8f929a"/><stop offset=".7" stop-color="#e4e6ea"/><stop offset="1" stop-color="#6d7076"/></linearGradient>
+            </defs>
+            <rect width="400" height="400" fill="url(#ftA)"/>
+            <circle cx="200" cy="196" r="128" fill="#0d0f12"/>
+            <circle cx="200" cy="196" r="128" fill="none" stroke="url(#ftB)" stroke-width="2.4"/>
+            <g fill="none" stroke="#C5C7CC">
+              <circle cx="200" cy="196" r="110" stroke-opacity=".16"/><circle cx="200" cy="196" r="96" stroke-opacity=".13"/>
+              <circle cx="200" cy="196" r="82" stroke-opacity=".16"/><circle cx="200" cy="196" r="68" stroke-opacity=".12"/>
+            </g>
+            <circle cx="200" cy="196" r="46" fill="url(#ftB)" opacity=".9"/>
+            <circle cx="200" cy="196" r="7" fill="#0a0b0d"/>
+            <path d="M200 68a128 128 0 0 1 108 60" fill="none" stroke="#ffffff" stroke-opacity=".5" stroke-width="2"/>
+            <rect x="0" y="352" width="400" height="48" fill="#0a0b0d" opacity=".6"/>
+            <line x1="34" y1="376" x2="366" y2="376" stroke="#C5C7CC" stroke-opacity=".28"/>
+            <circle cx="150" cy="376" r="5" fill="#e9ebef" fill-opacity=".8"/>
+          </svg>
+        </div>
+        <div class="track-body">
+          <h3 class="editable" data-i18n="feat.t1">[ Track Title 01 ]</h3>
+          <p class="editable" data-i18n="feat.d1">[ Short description placeholder — replace this text with real content in the source code. ]</p>
+          <div class="track-meta"><span data-i18n="feat.m1">Mood · Cinematic</span><span data-i18n="feat.brand">NIMA MUSIC</span></div>
+        </div>
+      </article>
+
+      <article class="track-card tilt" data-reveal style="--d:.09s">
+        <div class="track-art">
+          <span class="ph-badge" data-i18n="feat.badge">Editable Placeholder</span>
+          <span class="track-cat" data-i18n="feat.cat2">Emotional</span>
+          <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Featured artwork">
+            <defs>
+              <linearGradient id="ft2A" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d2128"/><stop offset="1" stop-color="#090a0c"/></linearGradient>
+              <linearGradient id="ft2B" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset=".5" stop-color="#a8abb2" stop-opacity=".4"/><stop offset="1" stop-color="#ffffff" stop-opacity=".8"/></linearGradient>
+            </defs>
+            <rect width="400" height="400" fill="url(#ft2A)"/>
+            <g fill="none" stroke="url(#ft2B)" stroke-width="2.2" stroke-linecap="round">
+              <path d="M40 300 C 120 120, 190 340, 268 150 S 372 210, 380 120"/>
+              <path d="M28 258 C 112 96, 186 300, 262 118 S 366 168, 386 84" stroke-opacity=".35" stroke-width="1.2"/>
+              <path d="M52 342 C 128 168, 196 372, 274 190 S 378 246, 392 160" stroke-opacity=".22" stroke-width="1"/>
+            </g>
+            <circle cx="268" cy="150" r="6" fill="#f4f4f4"/>
+            <circle cx="268" cy="150" r="20" fill="none" stroke="#C5C7CC" stroke-opacity=".3"/>
+            <g stroke="#C5C7CC" stroke-opacity=".12">
+              <line x1="0" y1="80" x2="400" y2="80"/><line x1="0" y1="200" x2="400" y2="200"/><line x1="0" y1="320" x2="400" y2="320"/>
+            </g>
+          </svg>
+        </div>
+        <div class="track-body">
+          <h3 class="editable" data-i18n="feat.t2">[ Track Title 02 ]</h3>
+          <p class="editable" data-i18n="feat.d2">[ Short description placeholder — replace this text with real content in the source code. ]</p>
+          <div class="track-meta"><span data-i18n="feat.m2">Mood · Emotional</span><span data-i18n="feat.brand">NIMA MUSIC</span></div>
+        </div>
+      </article>
+
+      <article class="track-card tilt" data-reveal style="--d:.18s">
+        <div class="track-art">
+          <span class="ph-badge" data-i18n="feat.badge">Editable Placeholder</span>
+          <span class="track-cat" data-i18n="feat.cat3">Electronic</span>
+          <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Featured artwork">
+            <defs>
+              <linearGradient id="ft3A" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#23272f"/><stop offset="1" stop-color="#090a0c"/></linearGradient>
+              <linearGradient id="ft3B" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9ebef"/><stop offset="1" stop-color="#5f6268"/></linearGradient>
+              <linearGradient id="ft3C" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a3e46"/><stop offset="1" stop-color="#14161a"/></linearGradient>
+            </defs>
+            <rect width="400" height="400" fill="url(#ft3A)"/>
+            <g transform="translate(200 200)">
+              <polygon points="0,-104 90,-52 90,52 0,104 -90,52 -90,-52" fill="url(#ft3C)" stroke="url(#ft3B)" stroke-width="1.6" stroke-opacity=".55"/>
+              <polygon points="0,-104 90,-52 0,0 -90,-52" fill="#ffffff" fill-opacity=".05"/>
+              <polygon points="0,0 90,-52 90,52 0,104" fill="#000000" fill-opacity=".28"/>
+              <line x1="-58" y1="26" x2="58" y2="26" stroke="#ffffff" stroke-opacity=".9" stroke-width="2.4"/>
+              <circle cx="0" cy="-104" r="4" fill="#f4f4f4"/>
+            </g>
+            <line x1="0" y1="352" x2="400" y2="352" stroke="#C5C7CC" stroke-opacity=".16"/>
+            <g fill="#e9ebef" fill-opacity=".45">
+              <rect x="60" y="330" width="2" height="14"/><rect x="72" y="322" width="2" height="22"/><rect x="84" y="334" width="2" height="10"/>
+              <rect x="316" y="328" width="2" height="16"/><rect x="328" y="320" width="2" height="24"/><rect x="340" y="332" width="2" height="12"/>
+            </g>
+          </svg>
+        </div>
+        <div class="track-body">
+          <h3 class="editable" data-i18n="feat.t3">[ Track Title 03 ]</h3>
+          <p class="editable" data-i18n="feat.d3">[ Short description placeholder — replace this text with real content in the source code. ]</p>
+          <div class="track-meta"><span data-i18n="feat.m3">Mood · Electronic</span><span data-i18n="feat.brand">NIMA MUSIC</span></div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="f-note" data-reveal>
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 8.5v.01M11 12h1v5h1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="9.2" stroke="currentColor" stroke-width="1.4" stroke-opacity=".5"/></svg>
+      <span data-i18n="feat.note">
+        Featured Sounds is a visual presentation section. All titles, descriptions and artworks above are clearly marked editable placeholders — replace them directly in the source code. No audio is hosted or played on this website.
+      </span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CTA ===================== -->
+<section class="cta" id="channel">
+  <div class="container">
+    <div class="cta-panel tilt-flat" id="ctaPanel">
+      <div class="cta-rings" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="cta-beam" aria-hidden="true"></div>
+      <div class="cta-in">
+        <p class="eyebrow" style="justify-content:center" data-reveal><span class="sec-num" data-i18n="n04">04</span> <span data-i18n="cta.eb">— Official Channel</span></p>
+        <h2 data-reveal="mask" data-split data-i18n-html="cta.h2">Your next favorite sound <em>is waiting.</em></h2>
+        <p data-reveal style="--d:.2s" data-i18n="cta.p">Discover Nima Music and stay connected with our latest releases.</p>
+        <div class="cta-actions" data-reveal style="--d:.3s">
+          <a class="btn btn-primary btn-lg" href="https://t.me/nimamp3x" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.5 3.5 2.8 10.9c-.9.4-.9 1.6.1 1.9l4.6 1.5 1.8 5.4c.3.8 1.3 1 1.9.4l2.6-2.6 4.6 3.4c.7.5 1.7.1 1.9-.7l3-15c.2-.9-.7-1.6-1.5-1.3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+            <span data-i18n="cta.btn">Join Nima Music</span>
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#music" data-nav><span data-i18n="cta.btn2">Hear The Moods</span></a>
+        </div>
+        <p class="cta-handle" data-reveal style="--d:.38s">t.me/nimamp3x</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="sec contact" id="contact">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow" data-reveal><span class="sec-num" data-i18n="n05">05</span> <span data-i18n="contact.eb">— Contact</span></p>
+        <h2 data-reveal="mask" data-split data-i18n-html="contact.h2">Get in touch.</h2>
+      </div>
+      <p data-reveal style="--d:.2s" data-i18n="contact.head">Two direct ways to reach NIMA MUSIC — email or Telegram.</p>
+    </div>
+
+    <div class="c-grid">
+
+      <article class="c-card tilt" data-reveal style="--d:0s">
+        <div class="c-ico">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="2.5" y="5" width="19" height="14" rx="3" stroke="currentColor" stroke-width="1.5"/>
+            <path d="m4 8 6.9 4.7a2 2 0 0 0 2.2 0L20 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <p class="c-lbl" data-i18n="contact.emailL">Email</p>
+        <p class="c-val"><a href="mailto:nima.shirmo@gmail.com" style="direction:ltr;display:inline-block">nima.shirmo@gmail.com</a></p>
+        <p class="c-sub" data-i18n="contact.emailSub">For collaborations, branding and all general enquiries.</p>
+        <a class="btn btn-ghost" href="mailto:nima.shirmo@gmail.com">
+          <span data-i18n="contact.emailBtn">Email Us</span>
+          <svg class="flip" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7m0 0h-7m7 0v7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </article>
+
+      <article class="c-card tilt" data-reveal style="--d:.1s">
+        <div class="c-ico">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M21.5 3.5 2.8 10.9c-.9.4-.9 1.6.1 1.9l4.6 1.5 1.8 5.4c.3.8 1.3 1 1.9.4l2.6-2.6 4.6 3.4c.7.5 1.7.1 1.9-.7l3-15c.2-.9-.7-1.6-1.5-1.3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="m7.6 14.3 10.2-7.6-6.4 9.6-.5 3.6-1.6-3.6-1.7-2Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-opacity=".65"/>
+          </svg>
+        </div>
+        <p class="c-lbl" data-i18n="contact.tgL">Telegram</p>
+        <p class="c-val"><a href="https://t.me/Nimanox7" target="_blank" rel="noopener noreferrer" style="direction:ltr;display:inline-block">@Nimanox7</a></p>
+        <p class="c-sub" data-i18n="contact.tgSub">Personal contact account — separate from the official music channel.</p>
+        <a class="btn btn-primary" href="https://t.me/Nimanox7" target="_blank" rel="noopener noreferrer">
+          <span data-i18n="contact.tgBtn">Contact On Telegram</span>
+          <svg class="flip" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7m0 0h-7m7 0v7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="container">
+    <div class="f-top">
+      <div class="f-brand">
+        <a href="#home" class="brand" data-nav aria-label="NIMA MUSIC">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+              <path d="M3 13.5V10a9 9 0 0 1 18 0v3.5" stroke="#C5C7CC" stroke-width="1.7" stroke-linecap="round"/>
+              <rect x="1.6" y="12.6" width="5" height="7.6" rx="2.4" fill="#C5C7CC"/>
+              <rect x="17.4" y="12.6" width="5" height="7.6" rx="2.4" fill="#C5C7CC"/>
+            </svg>
+          </span>
+          <span class="brand-name"><b data-i18n="brand.a">NIMA</b><i data-i18n="brand.b">MUSIC</i></span>
+        </a>
+        <p data-i18n="footer.p">More than music. It's a feeling. A place where every sound finds its mood.</p>
+        <div class="f-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+
+      <div class="f-col">
+        <h4 data-i18n="footer.nav">Navigate</h4>
+        <ul>
+          <li><a href="#home" data-nav data-i18n="nav.home">Home</a></li>
+          <li><a href="#about" data-nav data-i18n="nav.about">About</a></li>
+          <li><a href="#music" data-nav data-i18n="nav.music">Our Music</a></li>
+          <li><a href="#contact" data-nav data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="f-col">
+        <h4 data-i18n="footer.connect">Connect</h4>
+        <ul>
+          <li><a href="https://t.me/nimamp3x" target="_blank" rel="noopener noreferrer" data-i18n="footer.ch">Official Telegram Channel</a></li>
+          <li><a href="https://t.me/Nimanox7" target="_blank" rel="noopener noreferrer" data-i18n="footer.tg">Contact Telegram — @Nimanox7</a></li>
+          <li><a href="mailto:nima.shirmo@gmail.com" style="direction:ltr;display:inline-block">nima.shirmo@gmail.com</a></li>
+        </ul>
+      </div>
+
+      <div class="f-col">
+        <h4 data-i18n="footer.identity">Sound Identity</h4>
+        <ul>
+          <li><a href="#music" data-nav data-i18n="footer.s1">Rap</a></li>
+          <li><a href="#music" data-nav data-i18n="footer.s2">Emotional · Calm</a></li>
+          <li><a href="#music" data-nav data-i18n="footer.s3">Motivational · Cinematic</a></li>
+          <li><a href="#music" data-nav data-i18n="footer.s4">Electronic</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="f-bottom">
+      <span data-i18n="footer.copy">© 2026 NIMA MUSIC. All rights reserved.</span>
+      <span data-i18n="footer.slogan">More than music. It's a feeling.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== THREE.JS ===================== -->
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+
+const REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const canvas   = document.getElementById('scene');
+const heroEl   = document.getElementById('home');
+const fallback = document.getElementById('heroFallback');
+
+function hasWebGL(){
+  try{
+    const c = document.createElement('canvas');
+    return !!(window.WebGLRenderingContext && (c.getContext('webgl2') || c.getContext('webgl')));
+  }catch(e){ return false; }
+}
+
+if(!hasWebGL()){
+  canvas.style.display = 'none';
+  fallback.classList.add('show');
+}else{
+  initScene();
+}
+
+function initScene(){
+  const isMobile = window.innerWidth < 760;
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias:true, alpha:true, powerPreference:'high-performance' });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, isMobile ? 1.7 : 2));
+  renderer.setClearColor(0x000000, 0);
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.06;
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.shadowMap.enabled = !isMobile;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+  const scene  = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(32, 1, 0.1, 120);
+  camera.position.set(0, 0.1, 6.6);
+
+  function buildEnvironment(){
+    const pmrem = new THREE.PMREMGenerator(renderer);
+    const env = new THREE.Scene();
+    env.background = new THREE.Color(0x0a0b0d);
+    const panels = [];
+    const addPanel = (hex, mul, w, h, pos) => {
+      const mat = new THREE.MeshBasicMaterial({ color:new THREE.Color(hex).multiplyScalar(mul), side:THREE.DoubleSide });
+      const mesh = new THREE.Mesh(new THREE.PlaneGeometry(w, h), mat);
+      mesh.position.set(pos[0], pos[1], pos[2]);
+      mesh.lookAt(0, 0, 0);
+      env.add(mesh); panels.push(mesh);
+    };
+    addPanel(0xffffff, 3.4, 10, 10, [ 0,  7,  0]);
+    addPanel(0xdfe7ff, 5.2,  4,  9, [-7,  2,  3]);
+    addPanel(0xffffff, 7.0,  2,  8, [ 7,  2.5,-3]);
+    addPanel(0xbfc4cc, 1.4,  7,  5, [ 0, -1,  8]);
+    addPanel(0x2b2e34, 1.2, 12, 12, [ 0, -7,  0]);
+    addPanel(0x9aa3b2, 2.2,  3,  6, [ 3,  1,  6]);
+    const rt = pmrem.fromScene(env, 0.035);
+    panels.forEach(p => { p.geometry.dispose(); p.material.dispose(); });
+    pmrem.dispose();
+    return rt.texture;
+  }
+  scene.environment = buildEnvironment();
+
+  const matShell = new THREE.MeshPhysicalMaterial({ color:0x15171b, metalness:0.42, roughness:0.40, clearcoat:1.0, clearcoatRoughness:0.16, envMapIntensity:1.05 });
+  const matSilver = new THREE.MeshStandardMaterial({ color:0xC5C7CC, metalness:1.0, roughness:0.24, envMapIntensity:1.45 });
+  const matPolish = new THREE.MeshStandardMaterial({ color:0xEDEEF1, metalness:1.0, roughness:0.075, envMapIntensity:1.75 });
+  const matDarkMetal = new THREE.MeshStandardMaterial({ color:0x2a2d33, metalness:0.95, roughness:0.34, envMapIntensity:1.1 });
+  const matLeather = new THREE.MeshPhysicalMaterial({ color:0x0c0d10, metalness:0.0, roughness:0.94, sheen:0.55, sheenColor:new THREE.Color(0x4a4d55), sheenRoughness:0.7, envMapIntensity:0.55 });
+  const matGrille = new THREE.MeshStandardMaterial({ color:0x191b20, metalness:0.85, roughness:0.62, side:THREE.DoubleSide, envMapIntensity:0.8 });
+  const matGlass = new THREE.MeshPhysicalMaterial({ color:0xdfe6f2, metalness:0.0, roughness:0.05, transparent:true, opacity:0.22, envMapIntensity:2.4, clearcoat:1, clearcoatRoughness:0.02 });
+
+  function tube(points, radius, seg, mat){
+    const curve = new THREE.CatmullRomCurve3(points.map(p => new THREE.Vector3(p[0], p[1], p[2])));
+    const m = new THREE.Mesh(new THREE.TubeGeometry(curve, seg || 120, radius, 22, false), mat);
+    m.castShadow = true;
+    return m;
+  }
+
+  function createEarCup(){
+    const cup = new THREE.Group();
+    const shellProfile = [
+      new THREE.Vector2(0.001,0.200), new THREE.Vector2(0.180,0.206), new THREE.Vector2(0.340,0.198),
+      new THREE.Vector2(0.470,0.176), new THREE.Vector2(0.560,0.132), new THREE.Vector2(0.614,0.062),
+      new THREE.Vector2(0.634,-0.012), new THREE.Vector2(0.628,-0.090), new THREE.Vector2(0.596,-0.152),
+      new THREE.Vector2(0.548,-0.190), new THREE.Vector2(0.500,-0.200)
+    ];
+    const shell = new THREE.Mesh(new THREE.LatheGeometry(shellProfile, 72), matShell);
+    shell.castShadow = true; shell.receiveShadow = true;
+    cup.add(shell);
+
+    const faceProfile = [
+      new THREE.Vector2(0.001,0.214), new THREE.Vector2(0.150,0.218), new THREE.Vector2(0.290,0.212),
+      new THREE.Vector2(0.400,0.196), new THREE.Vector2(0.462,0.176)
+    ];
+    cup.add(new THREE.Mesh(new THREE.LatheGeometry(faceProfile, 72), matSilver));
+
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(0.470, 0.017, 14, 90), matPolish);
+    ring.rotation.x = Math.PI/2; ring.position.y = 0.176; cup.add(ring);
+
+    const ring2 = new THREE.Mesh(new THREE.TorusGeometry(0.155, 0.010, 12, 60), matPolish);
+    ring2.rotation.x = Math.PI/2; ring2.position.y = 0.222; cup.add(ring2);
+
+    const dot = new THREE.Mesh(new THREE.SphereGeometry(0.036, 24, 18), matPolish);
+    dot.position.y = 0.222; dot.scale.y = 0.5; cup.add(dot);
+
+    const mount = new THREE.Mesh(new THREE.CylinderGeometry(0.088, 0.088, 0.19, 28), matDarkMetal);
+    mount.rotation.x = Math.PI/2; mount.position.y = 0.06; cup.add(mount);
+    const cap = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.055, 0.235, 24), matPolish);
+    cap.rotation.x = Math.PI/2; cap.position.y = 0.06; cup.add(cap);
+
+    const pad = new THREE.Mesh(new THREE.TorusGeometry(0.404, 0.148, 26, 72), matLeather);
+    pad.rotation.x = Math.PI/2; pad.position.y = -0.245; pad.scale.y = 0.82; pad.castShadow = true;
+    cup.add(pad);
+
+    const grille = new THREE.Mesh(new THREE.CircleGeometry(0.352, 56), matGrille);
+    grille.rotation.x = Math.PI/2; grille.position.y = -0.205; cup.add(grille);
+    const gRing = new THREE.Mesh(new THREE.TorusGeometry(0.352, 0.012, 10, 56), matDarkMetal);
+    gRing.rotation.x = Math.PI/2; gRing.position.y = -0.205; cup.add(gRing);
+    const driver = new THREE.Mesh(new THREE.SphereGeometry(0.12, 28, 20, 0, Math.PI*2, 0, Math.PI/2), matDarkMetal);
+    driver.rotation.x = Math.PI; driver.position.y = -0.17; driver.scale.y = 0.55; cup.add(driver);
+
+    return cup;
+  }
+
+  const rig = new THREE.Group();
+  scene.add(rig);
+  const headphones = new THREE.Group();
+  rig.add(headphones);
+
+  const bandPts = [
+    [-1.155,-0.06,0],[-1.135,0.42,0],[-1.02,0.82,0],[-0.72,1.10,0],
+    [-0.34,1.245,0],[0,1.28,0],[0.34,1.245,0],[0.72,1.10,0],
+    [1.02,0.82,0],[1.135,0.42,0],[1.155,-0.06,0]
+  ];
+  headphones.add(tube(bandPts, 0.082, 180, matShell));
+
+  const spine = tube(bandPts.map(p => [p[0]*0.985, p[1] + 0.072, p[2]]), 0.028, 160, matSilver);
+  spine.scale.z = 1.35; headphones.add(spine);
+
+  const cushionPts = [[-0.95,0.46,0],[-0.70,0.90,0],[-0.36,1.12,0],[0,1.17,0],[0.36,1.12,0],[0.70,0.90,0],[0.95,0.46,0]];
+  const cushion = tube(cushionPts, 0.086, 140, matLeather);
+  cushion.scale.z = 1.55; cushion.position.y = -0.055; headphones.add(cushion);
+
+  for(let s = -1; s <= 1; s += 2){
+    headphones.add(tube(cushionPts.map(p => [p[0]*0.995, p[1] - 0.055, s * 0.10]), 0.006, 100, matDarkMetal));
+  }
+
+  function createSide(sign){
+    const side = new THREE.Group();
+    const arm = tube([[sign*1.152,0.06,0],[sign*1.148,-0.20,0],[sign*1.118,-0.44,0],[sign*1.058,-0.62,0]], 0.048, 90, matSilver);
+    arm.scale.z = 0.62; side.add(arm);
+    const slider = new THREE.Mesh(new THREE.BoxGeometry(0.07, 0.26, 0.035), matPolish);
+    slider.position.set(sign*1.146, -0.16, 0); side.add(slider);
+    const holder = new THREE.Group();
+    holder.position.set(sign*1.00, -0.80, 0);
+    holder.rotation.z = sign > 0 ? -Math.PI/2 : Math.PI/2;
+    holder.rotation.x = 0.045;
+    holder.add(createEarCup());
+    side.add(holder);
+    return side;
+  }
+  headphones.add(createSide(1));
+  headphones.add(createSide(-1));
+  headphones.rotation.set(-0.10, 0.62, 0.055);
+  headphones.position.y = 0.10;
+
+  const floaters = [];
+  function addFloater(mesh, base, speed, amp, spin){
+    mesh.position.set(base[0], base[1], base[2]);
+    rig.add(mesh);
+    floaters.push({ mesh, base:base.slice(), speed, amp, spin, phase:Math.random()*Math.PI*2 });
+  }
+  addFloater(new THREE.Mesh(new THREE.TorusGeometry(0.30,0.042,18,60), matPolish), [-2.55,1.02,-1.15], 0.55, 0.22, {x:.28,y:.42});
+  addFloater(new THREE.Mesh(new THREE.IcosahedronGeometry(0.26,1), matGlass), [2.52,-0.78,-0.7], 0.42, 0.26, {x:.2,y:.3});
+  addFloater(new THREE.Mesh(new THREE.OctahedronGeometry(0.17,0), matSilver), [2.05,1.42,-1.5], 0.68, 0.19, {x:.5,y:.36});
+  addFloater(new THREE.Mesh(new THREE.TorusGeometry(0.60,0.008,10,90), matSilver), [-1.95,-1.28,-1.0], 0.34, 0.16, {x:.16,y:.24});
+
+  const vinyl = new THREE.Group();
+  const vDisc = new THREE.Mesh(new THREE.CylinderGeometry(0.36,0.36,0.018,56), matShell);
+  const vRing = new THREE.Mesh(new THREE.TorusGeometry(0.36,0.008,10,60), matPolish);
+  vRing.rotation.x = Math.PI/2;
+  const vLabel = new THREE.Mesh(new THREE.CylinderGeometry(0.11,0.11,0.022,40), matSilver);
+  vinyl.add(vDisc, vRing, vLabel);
+  vinyl.rotation.set(0.5,0.3,0.25);
+  addFloater(vinyl, [-2.72,-0.42,-0.55], 0.48, 0.24, {x:0,y:.55});
+
+  addFloater(new THREE.Mesh(new THREE.CapsuleGeometry(0.035,0.52,6,16), matDarkMetal), [2.86,0.34,-1.35], 0.6, 0.2, {x:.3,y:.5});
+
+  scene.add(new THREE.AmbientLight(0x3a3f49, 0.55));
+  const key = new THREE.DirectionalLight(0xffffff, 2.6);
+  key.position.set(3.6, 4.8, 4.2);
+  if(!isMobile){
+    key.castShadow = true;
+    key.shadow.mapSize.set(1024,1024);
+    key.shadow.camera.near = 1; key.shadow.camera.far = 18;
+    key.shadow.camera.left = -3.4; key.shadow.camera.right = 3.4;
+    key.shadow.camera.top = 3.4; key.shadow.camera.bottom = -3.4;
+    key.shadow.bias = -0.0012; key.shadow.radius = 5;
+  }
+  scene.add(key);
+  const rim = new THREE.DirectionalLight(0xbcd0ff, 2.0); rim.position.set(-4.4,2.2,-3.6); scene.add(rim);
+  const fill = new THREE.DirectionalLight(0xdfe3ea, 0.85); fill.position.set(-1.5,-2.6,4.0); scene.add(fill);
+  const glow = new THREE.PointLight(0xffffff, 14, 12, 2); glow.position.set(0.4,1.2,2.6); scene.add(glow);
+
+  if(!isMobile){
+    const sp = new THREE.Mesh(new THREE.PlaneGeometry(16,16), new THREE.ShadowMaterial({ color:0x000000, opacity:0.42 }));
+    sp.rotation.x = -Math.PI/2; sp.position.y = -2.05; sp.receiveShadow = true;
+    scene.add(sp);
+  }
+
+  let dirSign = document.documentElement.dir === 'rtl' ? -1 : 1;
+  const base = { x:0, y:0, s:1 };
+
+  function layout(){
+    dirSign = document.documentElement.dir === 'rtl' ? -1 : 1;
+    const w = Math.max(1, heroEl.clientWidth);
+    const h = Math.max(1, heroEl.clientHeight);
+    const aspect = w / h;
+    camera.aspect = aspect;
+    if(w >= 1180){ camera.fov = 29; base.x = dirSign * 1.72; base.y = 0.02; base.s = 0.98; }
+    else if(w >= 940){ camera.fov = 32; base.x = dirSign * 1.55; base.y = 0.0; base.s = 0.88; }
+    else if(w >= 700){ camera.fov = 35; base.x = dirSign * 1.42; base.y = -0.05; base.s = 0.76; }
+    else if(aspect < 0.72){ camera.fov = 44; base.x = 0; base.y = -1.02; base.s = 0.56; }
+    else { camera.fov = 41; base.x = 0; base.y = -0.92; base.s = 0.62; }
+    camera.updateProjectionMatrix();
+    renderer.setSize(w, h, false);
+  }
+  window.__nimaSetDir = function(){ layout(); };
+
+  const ptr = { tx:0, ty:0, x:0, y:0 };
+  let scrollP = 0, heroVisible = true, running = true;
+
+  window.addEventListener('pointermove', e => {
+    ptr.tx = (e.clientX / window.innerWidth) * 2 - 1;
+    ptr.ty = (e.clientY / window.innerHeight) * 2 - 1;
+  }, { passive:true });
+  window.addEventListener('scroll', () => {
+    const hh = heroEl.offsetHeight || 1;
+    scrollP = Math.min(Math.max(window.scrollY / hh, 0), 1.35);
+  }, { passive:true });
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(en => { heroVisible = en[0].isIntersecting; }, { threshold:0 }).observe(heroEl);
+  }
+  document.addEventListener('visibilitychange', () => { running = !document.hidden; });
+  if('ResizeObserver' in window) new ResizeObserver(layout).observe(heroEl);
+  window.addEventListener('resize', layout);
+  window.addEventListener('orientationchange', () => setTimeout(layout, 260));
+  layout();
+
+  const clock = new THREE.Clock();
+  const BASE_RX = -0.10, BASE_RY = 0.62;
+
+  function frame(){
+    requestAnimationFrame(frame);
+    if(!running) return;
+    const dt = Math.min(clock.getDelta(), 0.05);
+    const t = clock.elapsedTime;
+    const k = REDUCED ? 1 : 0.055;
+    ptr.x += (ptr.tx - ptr.x) * k;
+    ptr.y += (ptr.ty - ptr.y) * k;
+    const idle = REDUCED ? 0 : 1;
+
+    camera.position.x = ptr.x * 0.42;
+    camera.position.y = 0.1 - ptr.y * 0.30;
+    camera.lookAt(base.x * 0.55, base.y * 0.45, 0);
+
+    rig.scale.setScalar(base.s * (1 - scrollP * 0.06));
+    rig.position.x = base.x + ptr.x * 0.16;
+    rig.position.y = base.y + Math.sin(t * 0.72) * 0.075 * idle - scrollP * 0.85;
+    rig.position.z = -scrollP * 0.55;
+
+    headphones.rotation.y = BASE_RY + ptr.x * 0.46 + Math.sin(t * 0.26) * 0.075 * idle;
+    headphones.rotation.x = BASE_RX - ptr.y * 0.26 + Math.cos(t * 0.33) * 0.035 * idle;
+    headphones.rotation.z = 0.055 + ptr.x * 0.05;
+
+    for(let i = 0; i < floaters.length; i++){
+      const f = floaters[i];
+      const ph = t * f.speed + f.phase;
+      f.mesh.position.x = f.base[0] + Math.sin(ph) * f.amp * 0.5 * idle;
+      f.mesh.position.y = f.base[1] + Math.cos(ph * 0.86) * f.amp * idle;
+      f.mesh.position.z = f.base[2] + Math.sin(ph * 0.6) * f.amp * 0.35 * idle;
+      f.mesh.rotation.x += f.spin.x * dt * idle;
+      f.mesh.rotation.y += f.spin.y * dt * idle;
+    }
+    glow.intensity = 12 + Math.sin(t * 1.5) * 2.4 * idle;
+
+    if(heroVisible || scrollP < 1.35) renderer.render(scene, camera);
+  }
+  frame();
+
+  rig.scale.setScalar(0.001);
+  let intro = 0;
+  (function introTick(){
+    intro += 0.016;
+    const p = Math.min(intro / 1.5, 1);
+    const e = 1 - Math.pow(1 - p, 3);
+    rig.scale.setScalar(base.s * (0.82 + 0.18 * e));
+    rig.position.y = base.y + (1 - e) * -0.7;
+    rig.rotation.y = (1 - e) * -0.55;
+    if(p < 1) requestAnimationFrame(introTick); else rig.rotation.y = 0;
+  })();
+
+  window.__NIMA_3D_READY__ = true;
+}
+
+setTimeout(() => {
+  if(!window.__NIMA_3D_READY__){
+    const c = document.getElementById('scene');
+    const f = document.getElementById('heroFallback');
+    if(c && !c.style.display) c.style.display = 'none';
+    if(f && !f.classList.contains('show')) f.classList.add('show');
+  }
+}, 5000);
+</script>
+
+<!-- ===================== I18N + UI ===================== -->
+<script>
+(function(){
+  'use strict';
+
+  const I18N = {
+    en: {
+      'meta.title':'NIMA MUSIC — More Than Music. It\u2019s A Feeling.',
+      'meta.desc':'NIMA MUSIC — a cinematic, independent music brand. A place where every sound finds its mood.',
+      'a11y.skip':'Skip to content',
+      'loader.txt':'NIMA MUSIC',
+      'brand.a':'NIMA','brand.b':'MUSIC',
+      'nav.home':'Home','nav.about':'About','nav.music':'Our Music','nav.contact':'Contact','nav.telegram':'Telegram',
+      'nav.openMenu':'Open menu','nav.closeMenu':'Close menu',
+      'n01':'01','n02':'02','n03':'03','n04':'04','n05':'05',
+      'm01':'01','m02':'02','m03':'03','m04':'04','m05':'05','m06':'06',
+
+      'hero.kicker':'NIMA MUSIC — SOUND BRAND',
+      'hero.h1':'MORE THAN MUSIC.<span class="l2">IT\u2019S A FEELING.</span>',
+      'hero.desc':'A place where every sound finds its mood.',
+      'hero.btn1':'Explore Nima Music','hero.btn2':'Join Our Telegram',
+      'hero.m1l':'Identity','hero.m1v':'Cinematic · Minimal',
+      'hero.m2l':'Sonic Moods','hero.m2v':'Six Worlds',
+      'hero.m3l':'Official Channel','hero.m3v':'@nimamp3x',
+      'hero.scroll':'Scroll',
+
+      'mq1':'More than music <em>it\u2019s a feeling</em>',
+      'mq2':'Nima Music','mq3':'Every sound finds its mood',
+      'mq4':'Rap · Emotional · Calm','mq5':'Motivational · Cinematic · Electronic',
+
+      'about.eb':'— The Brand',
+      'about.h2':'Sound, shaped into mood.',
+      'about.lead':'From emotional melodies to energetic rhythms, Nima Music brings different musical worlds together in one place.',
+      'about.p2':'NIMA MUSIC is an independent music brand built around atmosphere and identity. Every release, every visual and every mood is treated as one continuous piece of art — dark, cinematic, minimal and emotionally direct.',
+      'about.p3':'No noise. No clutter. Only sound that carries a feeling.',
+      'about.l1t':'Vision','about.l1d':'A single destination where different genres and moods live side by side.',
+      'about.l2t':'Style','about.l2d':'Cinematic, minimal and premium — a recognisable dark sonic identity.',
+      'about.l3t':'Focus','about.l3d':'Atmosphere first. Every sound is chosen for the feeling it creates.',
+      'about.chip1':'Cinematic','about.chip2':'Minimal','about.chip3':'Premium',
+
+      'music.eb':'— Music Identity','music.h2':'Six moods. One identity.','music.badge':'Mood',
+      'music.head':'The sonic worlds represented by NIMA MUSIC — each with its own atmosphere, texture and visual language.',
+      'mood1.t':'Rap','mood1.d':'Heavy low-end, sharp delivery and raw urban texture. Attitude in every bar.',
+      'mood1.tags':'<em>Boom Bap</em><em>Trap</em><em>Drill</em>',
+      'mood2.t':'Emotional','mood2.d':'Slow melodies and intimate vocals made for late nights and honest moments.',
+      'mood2.tags':'<em>Melodic</em><em>Lo-Fi</em><em>Soul</em>',
+      'mood3.t':'Calm','mood3.d':'Ambient layers and breathing space. Quiet sound designed to slow everything down.',
+      'mood3.tags':'<em>Ambient</em><em>Chill</em><em>Downtempo</em>',
+      'mood4.t':'Motivational','mood4.d':'Driving percussion and rising energy — sound that pushes forward movement.',
+      'mood4.tags':'<em>Epic</em><em>Hybrid</em><em>Drive</em>',
+      'mood5.t':'Cinematic','mood5.d':'Wide orchestral depth and tension built for visuals, trailers and imagination.',
+      'mood5.tags':'<em>Score</em><em>Trailer</em><em>Atmospheric</em>',
+      'mood6.t':'Electronic','mood6.d':'Synthetic textures, deep bass and precise rhythm — modern sound in motion.',
+      'mood6.tags':'<em>House</em><em>Synth</em><em>Bass</em>',
+
+      'feat.eb':'— Selection','feat.h2':'Featured Sounds',
+      'feat.head':'A visual showcase of featured selections from the NIMA MUSIC catalogue.',
+      'feat.badge':'Editable Placeholder',
+      'feat.t1':'[ Track Title 01 ]','feat.t2':'[ Track Title 02 ]','feat.t3':'[ Track Title 03 ]',
+      'feat.d1':'[ Short description placeholder — replace this text with real content in the source code. ]',
+      'feat.d2':'[ Short description placeholder — replace this text with real content in the source code. ]',
+      'feat.d3':'[ Short description placeholder — replace this text with real content in the source code. ]',
+      'feat.cat1':'Cinematic','feat.cat2':'Emotional','feat.cat3':'Electronic',
+      'feat.m1':'Mood · Cinematic','feat.m2':'Mood · Emotional','feat.m3':'Mood · Electronic',
+      'feat.brand':'NIMA MUSIC',
+      'feat.note':'Featured Sounds is a visual presentation section. All titles, descriptions and artworks above are clearly marked editable placeholders — replace them directly in the source code. No audio is hosted or played on this website.',
+
+      'cta.eb':'— Official Channel',
+      'cta.h2':'Your next favorite sound <em>is waiting.</em>',
+      'cta.p':'Discover Nima Music and stay connected with our latest releases.',
+      'cta.btn':'Join Nima Music','cta.btn2':'Hear The Moods',
+
+      'contact.eb':'— Contact','contact.h2':'Get in touch.',
+      'contact.head':'Two direct ways to reach NIMA MUSIC — email or Telegram.',
+      'contact.emailL':'Email','contact.emailSub':'For collaborations, branding and all general enquiries.','contact.emailBtn':'Email Us',
+      'contact.tgL':'Telegram','contact.tgSub':'Personal contact account — separate from the official music channel.','contact.tgBtn':'Contact On Telegram',
+
+      'footer.p':'More than music. It\u2019s a feeling. A place where every sound finds its mood.',
+      'footer.nav':'Navigate','footer.connect':'Connect','footer.identity':'Sound Identity',
+      'footer.ch':'Official Telegram Channel','footer.tg':'Contact Telegram — @Nimanox7',
+      'footer.s1':'Rap','footer.s2':'Emotional · Calm','footer.s3':'Motivational · Cinematic','footer.s4':'Electronic',
+      'footer.copy':'© 2026 NIMA MUSIC. All rights reserved.',
+      'footer.slogan':'More than music. It\u2019s a feeling.'
+    },
+
+    fa: {
+      'meta.title':'نیما موزیک — فراتر از موسیقی. یک احساس است.',
+      'meta.desc':'نیما موزیک — یک برند موسیقی مستقل و سینمایی. جایی که هر صدا حال و هوای خودش را پیدا می‌کند.',
+      'a11y.skip':'پرش به محتوا',
+      'loader.txt':'نیما موزیک',
+      'brand.a':'نیما','brand.b':'موزیک',
+      'nav.home':'خانه','nav.about':'درباره ما','nav.music':'موسیقی ما','nav.contact':'تماس با ما','nav.telegram':'تلگرام',
+      'nav.openMenu':'باز کردن منو','nav.closeMenu':'بستن منو',
+      'n01':'۰۱','n02':'۰۲','n03':'۰۳','n04':'۰۴','n05':'۰۵',
+      'm01':'۰۱','m02':'۰۲','m03':'۰۳','m04':'۰۴','m05':'۰۵','m06':'۰۶',
+
+      'hero.kicker':'نیما موزیک — برند صوتی',
+      'hero.h1':'فراتر از موسیقی.<span class="l2">یک احساس است.</span>',
+      'hero.desc':'جایی که هر صدا حال و هوای خودش را پیدا می‌کند.',
+      'hero.btn1':'کاوش در نیما موزیک','hero.btn2':'عضویت در تلگرام',
+      'hero.m1l':'هویت','hero.m1v':'سینمایی · مینیمال',
+      'hero.m2l':'مودهای صوتی','hero.m2v':'شش دنیا',
+      'hero.m3l':'کانال رسمی','hero.m3v':'@nimamp3x',
+      'hero.scroll':'اسکرول',
+
+      'mq1':'فراتر از موسیقی <em>یک احساس است</em>',
+      'mq2':'نیما موزیک','mq3':'هر صدا حال و هوای خود را می‌یابد',
+      'mq4':'رپ · احساسی · آرام','mq5':'انگیزشی · سینمایی · الکترونیک',
+
+      'about.eb':'— برند',
+      'about.h2':'صدا، در قالب احساس.',
+      'about.lead':'از ملودی‌های احساسی تا ریتم‌های پرانرژی، نیما موزیک دنیاهای مختلف موسیقی را در یک نقطه گرد هم می‌آورد.',
+      'about.p2':'نیما موزیک یک برند موسیقی مستقل است که بر پایهٔ اتمسفر و هویت ساخته شده است. هر انتشار، هر تصویر و هر مود، بخشی از یک اثر هنری پیوسته است — تاریک، سینمایی، مینیمال و از نظر احساسی بی‌واسطه.',
+      'about.p3':'بدون نویز. بدون شلوغی. تنها صدایی که احساس را منتقل می‌کند.',
+      'about.l1t':'دیدگاه','about.l1d':'یک مقصد واحد که ژانرها و مودهای مختلف در کنار هم زندگی می‌کنند.',
+      'about.l2t':'سبک','about.l2d':'سینمایی، مینیمال و پریمیوم — یک هویت صوتی تاریک و قابل تشخیص.',
+      'about.l3t':'تمرکز','about.l3d':'اول اتمسفر. هر صدا بر اساس احساسی که می‌سازد انتخاب می‌شود.',
+      'about.chip1':'سینمایی','about.chip2':'مینیمال','about.chip3':'پریمیوم',
+
+      'music.eb':'— هویت موسیقی','music.h2':'شش مود. یک هویت.','music.badge':'مود',
+      'music.head':'دنیاهای صوتی که نیما موزیک آن‌ها را بازنمایی می‌کند — هرکدام با اتمسفر، بافت و زبان بصری خاص خودش.',
+      'mood1.t':'رپ','mood1.d':'بیس سنگین، اجرای تیز و بافت خام شهری. در هر میزان، یک حضور قدرتمند.',
+      'mood1.tags':'<em>بوم‌بپ</em><em>ترپ</em><em>دریل</em>',
+      'mood2.t':'احساسی','mood2.d':'ملودی‌های آرام و وکال‌های صمیمی، ساخته‌شده برای شب‌های دیر و لحظه‌های صادقانه.',
+      'mood2.tags':'<em>ملودیک</em><em>لو-فای</em><em>سول</em>',
+      'mood3.t':'آرام','mood3.d':'لایه‌های امبینت و فضای تنفس. صدایی آرام که همه‌چیز را کند می‌کند.',
+      'mood3.tags':'<em>امبینت</em><em>چیل</em><em>دان‌تمپو</em>',
+      'mood4.t':'انگیزشی','mood4.d':'پرکاشن کوبنده و انرژی رو به رشد — صدایی که حرکت را به جلو هل می‌دهد.',
+      'mood4.tags':'<em>حماسی</em><em>هیبرید</em><em>درایو</em>',
+      'mood5.t':'سینمایی','mood5.d':'عمق ارکسترال گسترده و تعلیقی ساخته‌شده برای تصویر، تریلر و تخیل.',
+      'mood5.tags':'<em>اسکور</em><em>تریلر</em><em>اتمسفریک</em>',
+      'mood6.t':'الکترونیک','mood6.d':'بافت‌های سینتتیکی، بیس عمیق و ریتم دقیق — صدای مدرن در حرکت.',
+      'mood6.tags':'<em>هاوس</em><em>سینت</em><em>بیس</em>',
+
+      'feat.eb':'— گلچین','feat.h2':'صداهای ویژه',
+      'feat.head':'نمایشی بصری از گلچین آثار کاتالوگ نیما موزیک.',
+      'feat.badge':'متن قابل ویرایش',
+      'feat.t1':'[ عنوان ترک ۰۱ ]','feat.t2':'[ عنوان ترک ۰۲ ]','feat.t3':'[ عنوان ترک ۰۳ ]',
+      'feat.d1':'[ توضیح کوتاه — این متن را در سورس کد با محتوای واقعی جایگزین کنید. ]',
+      'feat.d2':'[ توضیح کوتاه — این متن را در سورس کد با محتوای واقعی جایگزین کنید. ]',
+      'feat.d3':'[ توضیح کوتاه — این متن را در سورس کد با محتوای واقعی جایگزین کنید. ]',
+      'feat.cat1':'سینمایی','feat.cat2':'احساسی','feat.cat3':'الکترونیک',
+      'feat.m1':'مود · سینمایی','feat.m2':'مود · احساسی','feat.m3':'مود · الکترونیک',
+      'feat.brand':'نیما موزیک',
+      'feat.note':'«صداهای ویژه» یک بخش معرفی بصری است. همهٔ عنوان‌ها، توضیحات و آثار هنری بالا متن‌های قابل ویرایش هستند — آن‌ها را مستقیماً در سورس کد جایگزین کنید. هیچ فایل صوتی روی این وب‌سایت میزبانی یا پخش نمی‌شود.',
+
+      'cta.eb':'— کانال رسمی',
+      'cta.h2':'صدای محبوب بعدی تو <em>در انتظار است.</em>',
+      'cta.p':'نیما موزیک را کشف کنید و از جدیدترین انتشارها باخبر بمانید.',
+      'cta.btn':'عضویت در نیما موزیک','cta.btn2':'شنیدن مودها',
+
+      'contact.eb':'— تماس','contact.h2':'در ارتباط باشید.',
+      'contact.head':'دو راه مستقیم برای ارتباط با نیما موزیک — ایمیل یا تلگرام.',
+      'contact.emailL':'ایمیل','contact.emailSub':'برای همکاری، برندینگ و همهٔ درخواست‌های عمومی.','contact.emailBtn':'ارسال ایمیل',
+      'contact.tgL':'تلگرام','contact.tgSub':'حساب تماس شخصی — جدا از کانال رسمی موسیقی.','contact.tgBtn':'تماس در تلگرام',
+
+      'footer.p':'فراتر از موسیقی. یک احساس است. جایی که هر صدا حال و هوای خودش را پیدا می‌کند.',
+      'footer.nav':'ناوبری','footer.connect':'ارتباط','footer.identity':'هویت صوتی',
+      'footer.ch':'کانال رسمی تلگرام','footer.tg':'تلگرام تماس — @Nimanox7',
+      'footer.s1':'رپ','footer.s2':'احساسی · آرام','footer.s3':'انگیزشی · سینمایی','footer.s4':'الکترونیک',
+      'footer.copy':'© ۲۰۲۶ نیما موزیک. تمامی حقوق محفوظ است.',
+      'footer.slogan':'فراتر از موسیقی. یک احساس است.'
+    }
+  };
+
+  const REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const root = document.documentElement;
+
+  const loader = document.getElementById('loader');
+  function hideLoader(){
+    if(!loader || loader.classList.contains('done')) return;
+    loader.classList.add('done');
+    document.body.classList.remove('is-locked');
+    setTimeout(function(){ if(loader.parentNode) loader.parentNode.removeChild(loader); }, 900);
+  }
+  document.body.classList.add('is-locked');
+  window.addEventListener('load', function(){ setTimeout(hideLoader, 1150); });
+  setTimeout(hideLoader, 3600);
+
+  function splitWords(el){
+    if(el.dataset.splitDone) return;
+    el.dataset.splitDone = '1';
+    let idx = 0;
+    (function walk(node){
+      Array.prototype.slice.call(node.childNodes).forEach(function(k){
+        if(k.nodeType === 3){
+          const parts = k.textContent.split(/(\s+)/);
+          const frag = document.createDocumentFragment();
+          parts.forEach(function(p){
+            if(!p.trim()){ frag.appendChild(document.createTextNode(p)); return; }
+            const w = document.createElement('span'); w.className = 'w';
+            const i = document.createElement('span'); i.className = 'i';
+            i.textContent = p;
+            i.style.transitionDelay = (idx * 0.045) + 's';
+            idx++;
+            w.appendChild(i); frag.appendChild(w);
+          });
+          node.replaceChild(frag, k);
+        }else if(k.nodeType === 1 && k.tagName !== 'BR'){
+          walk(k);
+        }
+      });
+    })(el);
+  }
+
+  let io = null;
+  if('IntersectionObserver' in window && !REDUCED){
+    io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('is-in'); io.unobserve(e.target); }
+      });
+    }, { threshold:0.14, rootMargin:'0px 0px -8% 0px' });
+  }
+  function observeReveals(){
+    document.querySelectorAll('[data-reveal]').forEach(function(el){
+      if(io){ if(!el.classList.contains('is-in')) io.observe(el); }
+      else el.classList.add('is-in');
+    });
+  }
+
+  const titleEl = document.querySelector('title');
+  const descEl  = document.querySelector('meta[name="description"]');
+  let currentLang = (root.lang === 'fa') ? 'fa' : 'en';
+
+  function positionIndicators(){
+    document.querySelectorAll('.lang').forEach(function(g){
+      const ind = g.querySelector('.lang-ind');
+      const act = g.querySelector('.lang-btn[aria-pressed="true"]');
+      if(!ind || !act) return;
+      ind.style.width = act.offsetWidth + 'px';
+      ind.style.left  = act.offsetLeft + 'px';
+    });
+  }
+
+  function syncLangUI(){
+    document.querySelectorAll('.lang').forEach(function(g){
+      g.querySelectorAll('.lang-btn').forEach(function(b){
+        b.setAttribute('aria-pressed', b.getAttribute('data-set-lang') === currentLang ? 'true' : 'false');
+      });
+    });
+    positionIndicators();
+  }
+
+  function applyLang(lang, animate){
+    const dict = I18N[lang] || I18N.en;
+    currentLang = lang;
+    root.lang = lang;
+    root.dir  = (lang === 'fa') ? 'rtl' : 'ltr';
+
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      const k = el.getAttribute('data-i18n');
+      if(dict[k] != null) el.textContent = dict[k];
+    });
+
+    document.querySelectorAll('[data-i18n-html]').forEach(function(el){
+      const k = el.getAttribute('data-i18n-html');
+      if(dict[k] == null) return;
+      el.innerHTML = dict[k];
+      if(el.hasAttribute('data-split')){
+        delete el.dataset.splitDone;
+        splitWords(el);
+        if(el.classList.contains('is-in')){
+          if(animate && !REDUCED){
+            el.classList.remove('is-in');
+            void el.offsetWidth;
+            requestAnimationFrame(function(){ el.classList.add('is-in'); });
+          }else{
+            el.classList.add('is-in');
+          }
+        }
+      }
+    });
+
+    document.querySelectorAll('[data-i18n-aria]').forEach(function(el){
+      const k = el.getAttribute('data-i18n-aria');
+      if(dict[k] != null) el.setAttribute('aria-label', dict[k]);
+    });
+
+    if(titleEl) titleEl.textContent = dict['meta.title'];
+    if(descEl)  descEl.setAttribute('content', dict['meta.desc']);
+
+    const burger = document.getElementById('burger');
+    if(burger){
+      const open = burger.getAttribute('aria-expanded') === 'true';
+      burger.setAttribute('aria-label', dict[open ? 'nav.closeMenu' : 'nav.openMenu']);
+    }
+
+    try{ localStorage.setItem('nima-lang', lang); }catch(e){}
+
+    syncLangUI();
+    if(typeof window.__nimaSetDir === 'function') window.__nimaSetDir(root.dir);
+
+    requestAnimationFrame(positionIndicators);
+    setTimeout(positionIndicators, 60);
+    setTimeout(positionIndicators, 420);
+  }
+
+  document.querySelectorAll('[data-set-lang]').forEach(function(b){
+    b.addEventListener('click', function(){
+      const l = b.getAttribute('data-set-lang');
+      if(l === currentLang) return;
+      applyLang(l, true);
+    });
+  });
+  window.addEventListener('resize', positionIndicators);
+  if(document.fonts && document.fonts.ready){ document.fonts.ready.then(positionIndicators); }
+
+  document.querySelectorAll('[data-split]').forEach(splitWords);
+  observeReveals();
+  applyLang(currentLang, false);
+
+  /* ---------- Nav / progress / active link ---------- */
+  const nav = document.getElementById('nav');
+  const progress = document.getElementById('progress');
+  const sections = ['home','about','music','featured','channel','contact']
+    .map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  const navAnchors = Array.prototype.slice.call(document.querySelectorAll('#navLinks a'));
+  const map = { home:'home', about:'about', music:'music', featured:'music', channel:'music', contact:'contact' };
+
+  let ticking = false;
+  function onScroll(){
+    if(ticking) return;
+    ticking = true;
+    requestAnimationFrame(function(){
+      const y = window.scrollY || window.pageYOffset;
+      nav.classList.toggle('scrolled', y > 28);
+      const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      progress.style.transform = 'scaleX(' + Math.min(y / max, 1) + ')';
+      let current = 'home';
+      sections.forEach(function(s){ if(y + 150 >= s.offsetTop) current = s.id; });
+      navAnchors.forEach(function(a){
+        if(a.getAttribute('href') === '#' + map[current]) a.setAttribute('aria-current','true');
+        else a.removeAttribute('aria-current');
+      });
+      ticking = false;
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive:true });
+  onScroll();
+
+  /* ---------- Curtain nav ---------- */
+  const curtain = document.getElementById('curtain');
+  let busy = false;
+  function scrollToId(id){
+    const el = document.querySelector(id);
+    if(!el) return;
+    const navH = nav.classList.contains('scrolled') ? 64 : 78;
+    const top = el.getBoundingClientRect().top + window.scrollY - (id === '#home' ? 0 : navH - 4);
+    if(REDUCED || busy){ window.scrollTo({ top:Math.max(top,0), behavior: REDUCED ? 'auto':'smooth' }); return; }
+    busy = true;
+    curtain.style.transformOrigin = 'bottom';
+    curtain.classList.add('active');
+    setTimeout(function(){
+      window.scrollTo({ top:Math.max(top,0), behavior:'auto' });
+      curtain.style.transformOrigin = 'top';
+      curtain.classList.remove('active');
+      setTimeout(function(){ busy = false; }, 460);
+    }, 400);
+  }
+  document.querySelectorAll('[data-nav]').forEach(function(a){
+    a.addEventListener('click', function(ev){
+      const href = a.getAttribute('href') || '';
+      if(href.charAt(0) !== '#') return;
+      ev.preventDefault();
+      closeMenu();
+      scrollToId(href);
+      history.replaceState(null, '', href);
+    });
+  });
+
+  /* ---------- Mobile menu ---------- */
+  const burger = document.getElementById('burger');
+  const mMenu  = document.getElementById('mMenu');
+  function openMenu(){
+    mMenu.classList.add('open');
+    mMenu.setAttribute('aria-hidden','false');
+    burger.setAttribute('aria-expanded','true');
+    burger.setAttribute('aria-label', (I18N[currentLang]||I18N.en)['nav.closeMenu']);
+    document.body.classList.add('is-locked');
+  }
+  function closeMenu(){
+    if(!mMenu.classList.contains('open')) return;
+    mMenu.classList.remove('open');
+    mMenu.setAttribute('aria-hidden','true');
+    burger.setAttribute('aria-expanded','false');
+    burger.setAttribute('aria-label', (I18N[currentLang]||I18N.en)['nav.openMenu']);
+    if(!loader || loader.classList.contains('done')) document.body.classList.remove('is-locked');
+  }
+  burger.addEventListener('click', function(){
+    if(mMenu.classList.contains('open')) closeMenu(); else openMenu();
+  });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeMenu(); });
+  window.addEventListener('resize', function(){ if(window.innerWidth > 940) closeMenu(); });
+
+  /* ---------- 3D tilt ---------- */
+  if(!REDUCED && window.matchMedia('(hover:hover) and (pointer:fine)').matches){
+    document.querySelectorAll('.tilt, .tilt-flat').forEach(function(el){
+      const flat = el.classList.contains('tilt-flat');
+      const maxTilt = flat ? 3.2 : 8.5;
+      let raf = null, rect = null;
+      el.addEventListener('pointerenter', function(){ rect = el.getBoundingClientRect(); });
+      el.addEventListener('pointermove', function(e){
+        if(!rect) rect = el.getBoundingClientRect();
+        const px = (e.clientX - rect.left) / rect.width;
+        const py = (e.clientY - rect.top) / rect.height;
+        el.style.setProperty('--mx', (px*100)+'%');
+        el.style.setProperty('--my', (py*100)+'%');
+        if(raf) return;
+        raf = requestAnimationFrame(function(){
+          raf = null;
+          const rx = (0.5 - py) * maxTilt;
+          const ry = (px - 0.5) * maxTilt;
+          el.style.transform = 'perspective(1100px) rotateX('+rx.toFixed(2)+'deg) rotateY('+ry.toFixed(2)+'deg) translate3d(0,-6px,0) scale(1.012)';
+        });
+      });
+      el.addEventListener('pointerleave', function(){
+        rect = null;
+        if(raf){ cancelAnimationFrame(raf); raf = null; }
+        el.style.transform = '';
+      });
+    });
+  }
+
+  /* ---------- Hero spotlight ---------- */
+  const spot = document.getElementById('heroSpot');
+  const hero = document.getElementById('home');
+  if(spot && hero && !REDUCED){
+    let sRaf = null, sx = 0, sy = 0;
+    hero.addEventListener('pointerenter', function(){ spot.style.opacity = '1'; });
+    hero.addEventListener('pointerleave', function(){ spot.style.opacity = '0'; });
+    hero.addEventListener('pointermove', function(e){
+      sx = e.clientX; sy = e.clientY;
+      if(sRaf) return;
+      sRaf = requestAnimationFrame(function(){
+        sRaf = null;
+        spot.style.transform = 'translate3d('+sx+'px,'+sy+'px,0) translate(-50%,-50%)';
+      });
+    }, { passive:true });
+  }
+
+  /* ---------- Hero copy parallax ---------- */
+  const heroCopy = document.querySelector('.hero-copy');
+  if(heroCopy && !REDUCED){
+    let hRaf = false;
+    window.addEventListener('scroll', function(){
+      if(hRaf) return;
+      hRaf = true;
+      requestAnimationFrame(function(){
+        hRaf = false;
+        const p = Math.min(window.scrollY / (window.innerHeight * 0.7), 1);
+        heroCopy.style.transform = 'translate3d(0,'+(p*-46)+'px,0)';
+        heroCopy.style.opacity = String(1 - p*1.05);
+      });
+    }, { passive:true });
+  }
+
+  /* ---------- Marquee safety ---------- */
+  const mq = document.getElementById('mqTrack');
+  if(mq && mq.scrollWidth <= mq.clientWidth) mq.innerHTML += mq.innerHTML;
+
+})();
+</script>
+</body>
+</html>
